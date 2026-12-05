@@ -37,7 +37,7 @@ const SocialMediaIcons = () => {
           aria-label={social.label}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03] text-zinc-300 transition-colors duration-200 hover:border-indigo-500/50 hover:text-white"
+          className="flex h-11 w-11 items-center justify-center rounded-lg border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] text-zinc-600 dark:text-zinc-300 transition-colors duration-200 hover:border-indigo-500/50 hover:text-zinc-900 dark:hover:text-white"
         >
           {social.icon}
         </a>

@@ -39,7 +39,7 @@ export default function TypingText() {
 
   return (
     <span className="inline-flex items-center">
-      <span className="text-xl font-light text-zinc-300 md:text-2xl">
+      <span className="text-xl font-light text-zinc-600 dark:text-zinc-300 md:text-2xl">
         {text}
       </span>
 

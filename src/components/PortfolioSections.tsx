@@ -36,7 +36,7 @@ export default function PortfolioSections() {
             <div
                 role="tablist"
                 aria-label="Portfolio sections"
-                className="flex w-full max-w-2xl items-stretch gap-1 rounded-xl border border-white/10 bg-white/[0.03] p-1.5 text-sm"
+                className="flex w-full max-w-2xl items-stretch gap-1 rounded-xl border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] p-1.5 text-sm"
             >
                 {tabs.map((tab) => (
                     <button
@@ -47,7 +47,7 @@ export default function PortfolioSections() {
                         className={`flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-3 font-medium transition-colors duration-200 ${
                             activeSection === tab.id
                                 ? "bg-indigo-600 text-white"
-                                : "text-zinc-400 hover:bg-white/[0.05] hover:text-white"
+                                : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-900/[0.05] dark:hover:bg-white/[0.05] hover:text-zinc-900 dark:hover:text-white"
                         }`}
                     >
                         {tab.icon}

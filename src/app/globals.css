@@ -54,7 +54,23 @@
 /* The custom cursor was removed in the clean redesign: hiding the native
    cursor hurts usability and accessibility, so the default cursor is kept. */
 
+/* Faint page grid — dark lines in light mode, light lines in dark mode. */
+.theme-grid {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.dark .theme-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+
 :root {
+  color-scheme: light;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
@@ -90,6 +106,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --background: oklch(0.19 0 0);
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.23 0 0);
