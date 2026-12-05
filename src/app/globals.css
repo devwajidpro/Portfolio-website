@@ -2,10 +2,6 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-*{
-  font-family: sans-serif;
-}
-
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -50,120 +46,13 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
-  --animate-pink-flow: pink-flow 2s ease-in-out infinite;
-  --animate-green-flow: green-flow 2s ease-in-out infinite;
-  --animate-blue-flow: blue-flow 2s ease-in-out infinite;
-
-  @keyframes pink-flow {
-    0%, 100% {
-      transform: translate(-50%, -50%) translate(0px, -10px) scale(1.25);
-      opacity: 1;
-    }
-
-    50% {
-      transform: translate(-50%, -50%) translate(115px, -110px) scale(1.25);
-      opacity: 1.2;
-    }
-
-  }
-
-  @keyframes green-flow {
-    0%, 100% {
-      transform: translate(-50%, -50%) translate(0px, -10px) scale(1);
-      opacity: 0.2;
-    }
-
-    50% {
-      transform: translate(-50%, -50%) translate(-125px, 75px) scale(1.1);
-      opacity: 0.85;
-    }
-  }
-
-  @keyframes blue-flow {
-    0%, 100% {
-      transform: translate(-50%, -50%) translate(0px, -10px) scale(0.7);
-      opacity: 0.2;
-    }
-
-    50% {
-      transform: translate(-50%, -50%) translate(125px, 75px) scale(1.1);
-      opacity: 0.8;
-    }
-  }
 }
 
 
 
 
-/* Custom Cursor */
-@media (pointer: fine) {
-  body,
-  a,
-  button,
-  input,
-  textarea {
-    cursor: none !important;
-  }
-}
-
-.custom-cursor-wrapper {
-  pointer-events: none;
-}
-
-/* Center Dot */
-.cursor-dot {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #a855f7;
-  box-shadow:
-    0 0 8px #a855f7,
-    0 0 16px rgba(168, 85, 247, 0.8),
-    0 0 25px rgba(139, 92, 246, 0.4);
-  z-index: 99999;
-  pointer-events: none;
-  margin-left: -4px;
-  margin-top: -4px;
-  will-change: transform;
-}
-
-/* Outer Following Ring */
-.cursor-ring {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  border: 2px solid rgba(168, 85, 247, 0.4);
-
-  background: radial-gradient(
-    circle,
-    rgba(168, 85, 247, 0.09) 0%,
-    rgba(139, 92, 246, 0.03) 60%,
-    transparent 100%
-  );
-
-  box-shadow:
-    0 0 15px rgba(168, 85, 247, 0.15),
-    inset 0 0 12px rgba(168, 85, 247, 0.08);
-
-  z-index: 99998;
-  pointer-events: none;
-  margin-left: -25px;
-  margin-top: -25px;
-  will-change: transform;
-}
-
-/* Touch devices */
-@media (pointer: coarse) {
-  .custom-cursor-wrapper {
-    display: none;
-  }
-}
+/* The custom cursor was removed in the clean redesign: hiding the native
+   cursor hurts usability and accessibility, so the default cursor is kept. */
 
 :root {
   --background: oklch(1 0 0);
@@ -172,7 +61,7 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
+  --primary: oklch(0.55 0.19 264);
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
@@ -183,7 +72,7 @@
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --ring: oklch(0.55 0.19 264);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -201,14 +90,14 @@
 }
 
 .dark {
-  --background: bg-[#050509];
+  --background: oklch(0.19 0 0);
   --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
+  --card: oklch(0.23 0 0);
   --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
+  --popover: oklch(0.23 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
+  --primary: oklch(0.62 0.18 264);
+  --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
@@ -218,7 +107,7 @@
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --ring: oklch(0.62 0.18 264);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);

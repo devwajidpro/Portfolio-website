@@ -7,32 +7,30 @@ const PortfolioSection = () => {
   return (
     <section
       id="Portfolio"
-      className="relative flex flex-col items-center justify-center pt-25 pb-15 px-4 text-center scroll-mt-24"
+      className="scroll-mt-24 py-20 sm:py-24"
     >
-        <div className='flex items-center flex-col justify-center w-full h-full gap-4 lg:pl-14 lg:pr-14 md:pl-10 md:pr-10 sm:pl-6 sm:pr-6 px-6 sm:px-8 md:px-16 lg:px-24 xl:px-32 py-4'>
-            <ScrollReveal className="flex justify-center items-center w-full mb-5">
-                <h2 className="bg-linear-to-r from-[#6366f1] to-[#a855f7] text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl bg-clip-text text-transparent font-bold">
-                Portfolio Showcase
-                </h2>
-            </ScrollReveal>
+      <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-6 px-6 text-center">
+        <ScrollReveal>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-400">
+            Portfolio
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            Portfolio Showcase
+          </h2>
+        </ScrollReveal>
 
-            <ScrollReveal
-                delay={0.1}
-                className="flex justify-center items-center w-full mb-3"
-            >
-                <p className="md:text-lg text-gray-400 max-w-2xl font-light text-center">
-                    Explore my web development projects, technical skills, and
-                    educational background. Discover the technologies I use to
-                    build modern, responsive, and scalable web applications.
-                </p>
-            </ScrollReveal>
+        <ScrollReveal delay={0.1}>
+          <p className="max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+            Explore my web development projects, technical skills, and
+            educational background. Discover the technologies I use to
+            build modern, responsive, and scalable web applications.
+          </p>
+        </ScrollReveal>
 
-            <div>
-                <PortfolioSections />
-            </div>
-
-            
+        <div className="w-full">
+          <PortfolioSections />
         </div>
+      </div>
     </section>
   )
 }

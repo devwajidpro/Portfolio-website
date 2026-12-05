@@ -39,12 +39,11 @@ export default function TypingText() {
 
   return (
     <span className="inline-flex items-center">
-      <span className="text-xl md:text-2xl bg-linear-to-r from-gray-100 to-gray-300 bg-clip-text text-transparent font-light">
+      <span className="text-xl font-light text-zinc-300 md:text-2xl">
         {text}
       </span>
 
-      <span className="ml-2 h-[1.5em] w-0.75 bg-linear-to-t from-[#6366f1] to-[#a855f7]
-        animate-pulse" />
+      <span className="ml-2 h-[1.5em] w-0.5 animate-pulse bg-indigo-500" />
     </span>
   )
 }

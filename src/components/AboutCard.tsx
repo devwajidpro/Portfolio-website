@@ -1,6 +1,6 @@
 
 import Link from "next/link";
-import { ArrowUpRight, Code2 } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import React from "react";
 
 interface StatsCardProps {
@@ -17,30 +17,18 @@ const StatsCard = ({
   description,
 }: StatsCardProps) => {
   return (
-    <div className="group relative w-full sm:w-[80%] md:w-[60%] lg:w-[40%] xl:w-[30%] max-w-xl min-w-0
-      rounded-xl border border-white/10
-      bg-[#191d38]/95 backdrop-blur-xl
-      p-2 sm:p-4
-      transition-all duration-300
-      hover:scale-[1.03] hover:opacity-100
-      hover:border-purple-500/30">
+    <div className="group w-full rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition-colors duration-200 hover:border-indigo-500/40 sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.75rem)]">
 
       {/* Top Section */}
       <div className="flex items-center justify-between">
 
         {/* Icon */}
-        <div className="w-10 h-10 sm:w-16 sm:h-16
-          rounded-full bg-[#303653]
-          flex items-center justify-center
-          text-white
-          [&>svg]:w-6 [&>svg]:h-6
-          sm:[&>svg]:w-8 sm:[&>svg]:h-8">
+        <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-400 [&>svg]:h-6 [&>svg]:w-6">
           {icon}
         </div>
 
         {/* Number */}
-        <span className="text-3xl sm:text-4xl
-          font-bold text-white">
+        <span className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
           {number}
         </span>
 
@@ -49,13 +37,13 @@ const StatsCard = ({
       {/* Bottom Section */}
       <div className="mt-5 space-y-2">
 
-        <h3 className="text-base sm:text-sm font-medium text-gray-300 text-left">
+        <h3 className="text-sm font-semibold tracking-wide text-zinc-200 text-left">
           {title}
         </h3>
 
         <div className="flex items-center justify-between gap-3">
 
-          <p className="text-xs sm:text-xs text-gray-400 text-left">
+          <p className="text-sm text-zinc-500 text-left">
             {description}
           </p>
 
@@ -63,11 +51,7 @@ const StatsCard = ({
           <Link
             href="#Portfolio"
             aria-label="View portfolio projects"
-            className="shrink-0 text-gray-400
-              transition-all duration-300
-              group-hover:text-white
-              group-hover:scale-125
-              hover:text-purple-400"
+            className="shrink-0 text-zinc-500 transition-colors duration-200 group-hover:text-indigo-400"
           >
             <ArrowUpRight size={18} />
           </Link>

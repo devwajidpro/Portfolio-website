@@ -1,8 +1,6 @@
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import CustomCursor from "@/components/CustomCursor";
 import BackgroundEffect from "@/components/BackgroundEffect";
 import Footer from "@/components/Footer";
 
@@ -25,7 +23,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Wajid Ali is a Full Stack Developer specializing in Next.js, React, JavaScript, Node.js, and MongoDB. Explore his web development projects, skills, and portfolio.",
+    "Wajid Ali is a Full Stack Developer specializing in Next.js, React, TypeScript, Node.js, and MongoDB. View his projects and skills.",
 
   applicationName: "Dev Wajid Pro",
 
@@ -47,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Wajid Ali | Full Stack Developer | Dev Wajid Pro",
     description:
-      "Explore Wajid Ali's portfolio, projects, and skills in Next.js, React, JavaScript, Node.js, and modern web development.",
+      "Explore Wajid Ali's portfolio, projects, and skills in Next.js, React, TypeScript, Node.js, and MongoDB.",
     url: "https://www.devwajidpro.com",
     siteName: "Dev Wajid Pro",
     locale: "en_US",
@@ -58,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Wajid Ali | Full Stack Developer",
     description:
-      "Explore Wajid Ali's web development portfolio, featuring Next.js, React, JavaScript, and Node.js projects.",
+      "Wajid Ali's web development portfolio — Next.js, React, TypeScript, Node.js, and MongoDB projects.",
   },
 
   robots: {
@@ -133,7 +131,6 @@ export default function RootLayout({
         />
 
         <BackgroundEffect />
-        <CustomCursor />
         {children}
         <Footer />
       </body>

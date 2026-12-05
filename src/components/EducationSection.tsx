@@ -5,7 +5,6 @@ import {
   MapPin,
   BookOpen,
   Award,
-  ArrowUpRight,
 } from "lucide-react";
 
 const education = [
@@ -64,26 +63,26 @@ export default function EducationSection() {
                 <div
                   className={`absolute -left-[17px] top-0 flex h-8 w-8 items-center justify-center rounded-full border ${
                     item.current
-                      ? "border-purple-400 bg-purple-500/15 text-purple-300"
-                      : "border-white/15 bg-[#11111b] text-gray-400"
+                      ? "border-indigo-400 bg-indigo-500/15 text-indigo-300"
+                      : "border-white/15 bg-[#111113] text-zinc-400"
                   }`}
                 >
                   <Icon size={15} />
                 </div>
 
                 {/* Card */}
-                <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-5 transition-colors duration-300 hover:border-purple-400/30 hover:bg-white/[0.04] sm:p-7">
+                <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-left transition-colors duration-200 hover:border-indigo-500/40 sm:p-7">
 
                   {/* Top Row */}
                   <div className="flex flex-wrap items-center justify-between gap-3">
 
-                    <span className="text-xs font-medium tracking-wide text-gray-500">
+                    <span className="text-xs font-medium tracking-wide text-zinc-500">
                       {String(index + 1).padStart(2, "0")} / EDUCATION
                     </span>
 
                     {item.current && (
-                      <span className="flex items-center gap-2 text-xs font-medium text-emerald-400">
-                        <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                      <span className="flex items-center gap-2 text-xs font-medium text-indigo-400">
+                        <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" />
                         Currently Studying
                       </span>
                     )}
@@ -91,33 +90,33 @@ export default function EducationSection() {
 
                   {/* Title */}
                   <div className="mt-5">
-                    <h3 className="text-xl font-semibold text-white sm:text-2xl">
+                    <h3 className="text-xl font-semibold tracking-tight text-white sm:text-2xl">
                       {item.degree}
-                      <span className="ml-2 text-base font-normal text-gray-500">
+                      <span className="ml-2 text-base font-normal text-zinc-500">
                         ({item.short})
                       </span>
                     </h3>
 
-                    <p className="mt-2 text-sm font-medium text-purple-300 sm:text-base">
+                    <p className="mt-2 text-sm font-medium text-indigo-300 sm:text-base">
                       {item.institute}
                     </p>
                   </div>
 
                   {/* Details */}
-                  <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xs text-gray-400 sm:text-sm">
+                  <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xs text-zinc-400 sm:text-sm">
                     <span className="flex items-center gap-2">
-                      <CalendarDays size={15} className="text-gray-500" />
+                      <CalendarDays size={15} className="text-zinc-500" />
                       {item.duration}
                     </span>
 
                     <span className="flex items-center gap-2">
-                      <MapPin size={15} className="text-gray-500" />
+                      <MapPin size={15} className="text-zinc-500" />
                       {item.location}
                     </span>
                   </div>
 
                   {/* Description */}
-                  <p className="mt-5 max-w-2xl text-sm leading-7 text-gray-400">
+                  <p className="mt-5 max-w-2xl text-sm leading-7 text-zinc-400">
                     {item.description}
                   </p>
 

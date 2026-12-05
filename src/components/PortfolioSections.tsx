@@ -24,140 +24,63 @@ export default function PortfolioSections() {
     ];
     const [activeSection, setActiveSection] = useState("Project")
 
+    const tabs = [
+        { id: "Project", label: "Projects", icon: <Code size={18} className="hidden sm:block" /> },
+        { id: "Education", label: "Education", icon: <GraduationCap size={20} className="hidden sm:block" /> },
+        { id: "Skills", label: "Tech Stack", icon: <Layers size={18} className="hidden sm:block" /> },
+    ] as const;
+
     return (
         <>
-        <ScrollReveal delay={0.2} className="flex items-center gap-3 mb-6 w-full flex-wrap justify-center">
-            <div className="flex w-full sm:w-[90%] md:w-[90%] lg:w-[90%] xl:w-[90%] 2xl:w-[90%] min-w-0 h-14 sm:h-18 md:h-22 items-stretch gap-1 p-1.5
-            bg-[#0f0a19]/60 backdrop-blur-xl
-            border border-purple-500/20
-            rounded-lg shadow-lg shadow-purple-950/20
-            text-sm">
-
-            {/* Projects */}
-            <div className="flex flex-1 items-center">
-                <input
-                    type="radio"
-                    name="options"
-                    id="Project"
-                    className="hidden peer"
-                    onChange={() => setActiveSection("Project")}
-                    checked={activeSection === "Project"}
-                />
-
-                <label
-                    htmlFor="Project"
-                    className="flex flex-1 h-full items-center justify-center 
-                    cursor-pointer rounded-md px-0 sm:px-4 gap-0 sm:gap-2
-                    text-gray-400 font-medium
-                    transition-all duration-300 ease-in-out
-                    hover:text-white hover:bg-purple-500/10
-                    peer-checked:bg-linear-to-r
-                    peer-checked:from-indigo-600
-                    peer-checked:to-purple-600
-                    peer-checked:text-white
-                    peer-checked:shadow-md
-                    peer-checked:shadow-purple-500/20
-                    peer-checked:border
-                    peer-checked:border-purple-400/30">
-
-                    <Code size={18} className="hidden sm:block" />
-                    Projects
-                </label>
-            </div>
-
-
-            {/* Education */}
-            <div className="flex flex-1 items-center">
-                <input
-                    type="radio"
-                    name="options"
-                    id="Education"
-                    className="hidden peer"
-                    onChange={() => setActiveSection("Education")}
-                    checked={activeSection === "Education"}
-                />
-
-                <label
-                    htmlFor="Education"
-                    className="flex flex-1 h-full items-center justify-center 
-                    cursor-pointer rounded-md px-0 sm:px-4 gap-0 sm:gap-2
-                    text-gray-400 font-medium
-                    transition-all duration-300 ease-in-out
-                    hover:text-white hover:bg-purple-500/10
-                    peer-checked:bg-linear-to-r
-                    peer-checked:from-indigo-600
-                    peer-checked:to-purple-600
-                    peer-checked:text-white
-                    peer-checked:shadow-md
-                    peer-checked:shadow-purple-500/20
-                    peer-checked:border
-                    peer-checked:border-purple-400/30">
-
-                    <GraduationCap size={20} className="hidden sm:block"/>
-                    Education
-                </label>
-            </div>
-
-
-            {/* Tech Stack */}
-            <div className="flex flex-1 items-center">
-                <input
-                    type="radio"
-                    name="options"
-                    id="Skills"
-                    className="hidden peer"
-                    onChange={() => setActiveSection("Skills")}
-                    checked={activeSection === "Skills"}
-                />
-
-                <label
-                    htmlFor="Skills"
-                    className="flex flex-1 h-full items-center justify-center 
-                    cursor-pointer rounded-md px-0 sm:px-4 gap-0 sm:gap-2
-                    text-gray-400 font-medium
-                    transition-all duration-300 ease-in-out
-                    hover:text-white hover:bg-purple-500/10
-                    peer-checked:bg-linear-to-r
-                    peer-checked:from-indigo-600
-                    peer-checked:to-purple-600
-                    peer-checked:text-white
-                    peer-checked:shadow-md
-                    peer-checked:shadow-purple-500/20
-                    peer-checked:border
-                    peer-checked:border-purple-400/30">
-
-                    <Layers size={18} className="hidden sm:block"/>
-                    Tech Stack
-                </label>
-            </div>
-
+        <ScrollReveal delay={0.2} className="mb-8 flex w-full justify-center">
+            <div
+                role="tablist"
+                aria-label="Portfolio sections"
+                className="flex w-full max-w-2xl items-stretch gap-1 rounded-xl border border-white/10 bg-white/[0.03] p-1.5 text-sm"
+            >
+                {tabs.map((tab) => (
+                    <button
+                        key={tab.id}
+                        role="tab"
+                        aria-selected={activeSection === tab.id}
+                        onClick={() => setActiveSection(tab.id)}
+                        className={`flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-3 font-medium transition-colors duration-200 ${
+                            activeSection === tab.id
+                                ? "bg-indigo-600 text-white"
+                                : "text-zinc-400 hover:bg-white/[0.05] hover:text-white"
+                        }`}
+                    >
+                        {tab.icon}
+                        {tab.label}
+                    </button>
+                ))}
             </div>
         </ScrollReveal>
 
         <div hidden={activeSection !== "Project"}>
             <ScrollReveal
                 delay={0.3}
-                className="flex flex-wrap justify-center items-center w-full mb-3 gap-3"
+                className="flex flex-wrap justify-center items-stretch w-full mb-3 gap-4"
             >
-                
-                <ProjectCard 
-                image="/MegaBlog.png" 
+
+                <ProjectCard
+                image="/MegaBlog.png"
                 title="MegaBlog"
                 description="A full-stack blogging platform built with React and Appwrite, featuring user authentication, blog creation, and content management."
                 demoLink="https://appwriteblog-sage-eta.vercel.app/"
                 detail="/project/megablog" />
 
-                <ProjectCard 
-                image="/AI-Resume-Builder.png" 
+                <ProjectCard
+                image="/AI-Resume-Builder.png"
                 title="AI Resume Builder"
                 description="An AI-powered resume builder built with the MERN stack, allowing users to create, customize, and share professional resumes."
                 demoLink="https://resume-builder-eight-topaz-53.vercel.app/"
                 detail='/project/resumebuilder' />
-                
 
 
-                <ProjectCard 
-                image="/Portfolio.png" 
+
+                <ProjectCard
+                image="/Portfolio.png"
                 title="Portfolio Website"
                 description="A personal developer portfolio built with Next.js and TypeScript to showcase projects, technical skills, and web development experience."
                 demoLink="https://www.devwajidpro.com"
@@ -168,7 +91,7 @@ export default function PortfolioSections() {
         <div hidden={activeSection !== "Skills"}>
             <ScrollReveal
                 delay={0.3}
-                className="flex flex-wrap justify-center items-center w-full mb-3 gap-6"
+                className="flex flex-wrap justify-center items-center w-full mb-3 gap-3"
             >
                 { skills.map((skill) => (
                     <SkillsCard key={skill.title} image={skill.image} title={skill.title} />
@@ -188,4 +111,3 @@ export default function PortfolioSections() {
         </>
     );
 }
-

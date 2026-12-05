@@ -5,7 +5,7 @@ import ProjectPreview from "@/components/ProjectPreview";
 export const metadata: Metadata = {
   title: "AI Resume Builder | MERN Stack & Gemini AI Project",
   description:
-    "Explore an AI-powered Resume Builder developed by Wajid Ali using the MERN stack and Gemini AI. Create professional resumes, enhance content with AI, choose modern templates, and share resumes online.",
+    "AI Resume Builder by Wajid Ali, built with the MERN stack and Gemini AI. Create, customize, and share professional resumes online.",
   alternates: {
     canonical: "/project/resumebuilder",
   },

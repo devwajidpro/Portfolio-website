@@ -5,7 +5,7 @@ import ProjectPreview from "@/components/ProjectPreview";
 export const metadata: Metadata = {
   title: "MegaBlog | Full Stack Blogging Platform",
   description:
-    "Explore MegaBlog, a full-stack blogging platform built with React, Node.js, Express.js, MongoDB, and Appwrite. Create, edit, publish, and manage blog posts with a responsive user-friendly interface.",
+    "MegaBlog is a full-stack blogging platform built with React, Node.js, Express, MongoDB, and Appwrite. Create, edit, and manage blog posts.",
   keywords: [
     "MegaBlog",
     "Blogging Platform",

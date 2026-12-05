@@ -3,41 +3,26 @@ import Link from 'next/link'
 
 const Button = () => {
   return (
-    <div className="relative flex flex-wrap gap-4  items-center">
+    <div className="flex flex-wrap items-center gap-4">
+      {/* Projects Button — primary */}
+      <Link
+        href="#Portfolio"
+        className="flex items-center gap-2 rounded-lg bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-indigo-500 sm:text-base"
+      >
+        Projects
+        <ExternalLink className="h-4 w-4" />
+      </Link>
 
-      {/* Projects Button */}
-      <div className="relative group/projects">
-
-        <div className="absolute -inset-0.5 bg-linear-to-r from-[#4f52c9] to-[#8644c5] rounded-lg opacity-50 blur-md group-hover/projects:opacity-90 transition-all duration-700" />
-
-        <Link
-          href="#Portfolio"
-          className="relative px-8 py-3 rounded-lg bg-black/40 backdrop-blur-xl border border-white/10 group-hover/projects:gap-3 transition-all duration-300 flex items-center gap-2 text-sm sm:text-base font-medium text-gray-300"
-        >
-          Projects
-          <ExternalLink className="w-4 h-4 ml-2 group-hover/projects:translate-x-1 transition-transform duration-300" />
-        </Link>
-
-      </div>
-
-      {/* Contact Button */}
-      <div className="relative group/contact">
-
-        <div className="absolute -inset-0.5 bg-linear-to-r from-[#4f52c9] to-[#8644c5] rounded-lg opacity-50 blur-md group-hover/contact:opacity-90 transition-all duration-700" />
-
-        <Link
-          href="#Contact"
-          className="relative px-8 py-3 rounded-lg bg-black/40 backdrop-blur-xl border border-white/10 group-hover/contact:gap-3 transition-all duration-300 flex items-center gap-2 text-sm sm:text-base font-medium text-gray-300"
-        >
-          Contact
-          <Mail className="w-4 h-4 ml-2 group-hover/contact:translate-x-1 transition-transform duration-300" />
-        </Link>
-
-      </div>
-
+      {/* Contact Button — secondary */}
+      <Link
+        href="#Contact"
+        className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-zinc-200 transition-colors duration-200 hover:border-white/20 hover:bg-white/[0.06] sm:text-base"
+      >
+        Contact
+        <Mail className="h-4 w-4" />
+      </Link>
     </div>
   )
 }
 
 export default Button
-
