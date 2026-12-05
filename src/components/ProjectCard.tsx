@@ -19,43 +19,45 @@ export default function ProjectCard({
   detail,
 }: ProjectCardProps) {
   return (
-    <article className="p-4 hover:border border-[#561c8d] hover:-translate-y-1 transition duration-300 rounded-lg shadow w-full sm:w-[78%] md:w-[58%] lg:w-[38%] xl:w-[28%] max-w-xl min-w-0 bg-[#191d38]/95 backdrop-blur-xl group">
+    <article className="group flex w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-colors duration-200 hover:border-indigo-500/40 sm:w-[calc(50%-0.375rem)] lg:w-[calc(33.333%-0.5rem)]">
 
       <Image
-        className="rounded-md max-h-40 w-full object-cover group-hover:scale-105 transition-all"
+        className="aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
         src={image}
         alt={`${title} web application project preview`}
         width={600}
         height={400}
       />
 
-      <h3 className="bg-linear-to-r from-blue-200 via-purple-200 to-pink-200 bg-clip-text text-transparent text-xl font-semibold ml-2 mt-4 text-left">
-        {title}
-      </h3>
+      <div className="flex flex-1 flex-col p-5">
+        <h3 className="text-lg font-semibold tracking-tight text-white">
+          {title}
+        </h3>
 
-      <p className="text-zinc-400 text-sm/6 mt-2 ml-2 mb-2 text-left">
-        {description}
-      </p>
+        <p className="mt-2 flex-1 text-sm leading-relaxed text-zinc-400">
+          {description}
+        </p>
 
-      <div className="pt-4 flex items-center justify-between">
-        <a
-          href={demoLink}
-          aria-label={`View ${title} live demo`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center space-x-2 text-blue-400 hover:text-blue-300 transition-colors duration-200 gap-2"
-        >
-          Live Demo
-          <SquareArrowOutUpRight size={16} />
-        </a>
+        <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4">
+          <a
+            href={demoLink}
+            aria-label={`View ${title} live demo`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-indigo-400 transition-colors duration-200 hover:text-indigo-300"
+          >
+            Live Demo
+            <SquareArrowOutUpRight size={15} />
+          </a>
 
-        <Link
-          href={detail}
-          className="inline-flex items-center space-x-2 px-4 py-2 rounded-lg bg-white/5 hover:bg-white/10 text-white/90 transition-all duration-200 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-purple-500/50"
-        >
-          Details
-          <ArrowRight size={20} />
-        </Link>
+          <Link
+            href={detail}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2 text-sm font-medium text-zinc-200 transition-colors duration-200 hover:border-white/20 hover:bg-white/[0.06] focus:outline-none focus:ring-2 focus:ring-indigo-500/50"
+          >
+            Details
+            <ArrowRight size={16} />
+          </Link>
+        </div>
       </div>
     </article>
   );

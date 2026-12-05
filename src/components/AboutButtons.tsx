@@ -3,39 +3,29 @@ import Link from 'next/link'
 
 const Button = () => {
   return (
-    <div className="relative flex flex-wrap gap-4  items-center justify-center">
+    <div className="flex flex-wrap items-center justify-center gap-4">
 
-      {/* CV Button */}
-      <div className="relative group/projects">
+      {/* CV Button — primary */}
+      <Link
+          href="/Wajid_Ali_CV.pdf"
+          download="Wajid-Ali-CV.pdf"
+        className="flex items-center gap-2 rounded-lg bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-indigo-500 sm:text-base"
+      >
+          Download CV
+         <FileText className="h-4 w-4" />
+      </Link>
 
-       
-        <Link
-            href="/Wajid_Ali_CV.pdf"
-            download="Wajid-Ali-CV.pdf"
-          className="relative px-8 py-3 rounded-lg bg-linear-to-r from-[#6366f1] to-[#a855f7] border-white/10 group-hover/projects:gap-3 group-hover/projects:scale-105 transition-all duration-300 flex items-center gap-2 text-sm sm:text-base font-medium text-gray-300"
-        >
-            Download CV
-           <FileText className="w-4 h-4 ml-2 group-hover/contact:translate-x-1 transition-transform duration-300" />
-        </Link>
-
-      </div>
-
-      {/* Project Button */}
-      <div className="relative group/contact">
-
-        <Link
-          href="#Portfolio"
-          className="relative px-8 py-3 rounded-lg  backdrop-blur-xl border border-white/10 group-hover/contact:gap-3 group-hover/projects:scale-105 transition-all duration-300 flex items-center gap-2 text-sm sm:text-base font-medium text-gray-300"
-        >
-          View Projects
-          <Code className="w-4 h-4 ml-2 group-hover/contact:translate-x-1 transition-transform duration-300" />
-        </Link>
-
-      </div>
+      {/* Project Button — secondary */}
+      <Link
+        href="#Portfolio"
+        className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-zinc-200 transition-colors duration-200 hover:border-white/20 hover:bg-white/[0.06] sm:text-base"
+      >
+        View Projects
+        <Code className="h-4 w-4" />
+      </Link>
 
     </div>
   )
 }
 
 export default Button
-

@@ -5,7 +5,7 @@ import ProjectPreview from "@/components/ProjectPreview";
 export const metadata: Metadata = {
   title: "Portfolio Website | Next.js & TypeScript Project",
   description:
-    "Explore Wajid Ali's personal portfolio website, built with Next.js, React, TypeScript, and Tailwind CSS. Discover its responsive design, interactive animations, projects showcase, and modern UI.",
+    "Wajid Ali's portfolio website, built with Next.js, React, TypeScript, and Tailwind CSS. Responsive design, projects, and skills.",
   alternates: {
     canonical: "/project/portfolio",
   },
