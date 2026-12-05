@@ -12,17 +12,17 @@ const AboutSection = () => {
     >
       <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-6 px-6 text-center">
         <ScrollReveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
             About
           </p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-4xl">
             About Me
           </h2>
         </ScrollReveal>
 
         <ScrollReveal delay={0.1}>
-          <p className="max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-            I&apos;m <span className="font-medium text-zinc-200">Wajid Ali</span>,
+          <p className="max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-lg">
+            I&apos;m <span className="font-medium text-zinc-700 dark:text-zinc-200">Wajid Ali</span>,
             a Full Stack Developer focused on building modern and scalable
             web applications. I work with Next.js, React, JavaScript,
             TypeScript, Node.js, and MongoDB to create responsive user

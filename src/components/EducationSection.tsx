@@ -49,7 +49,7 @@ export default function EducationSection() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
 
         {/* Timeline */}
-        <div className="relative ml-2 border-l border-white/10 sm:ml-3">
+        <div className="relative ml-2 border-l border-zinc-200 dark:border-white/10 sm:ml-3">
 
           {education.map((item, index) => {
             const Icon = item.icon;
@@ -63,15 +63,15 @@ export default function EducationSection() {
                 <div
                   className={`absolute -left-[17px] top-0 flex h-8 w-8 items-center justify-center rounded-full border ${
                     item.current
-                      ? "border-indigo-400 bg-indigo-500/15 text-indigo-300"
-                      : "border-white/15 bg-[#111113] text-zinc-400"
+                      ? "border-indigo-400 bg-indigo-500/15 text-indigo-700 dark:text-indigo-300"
+                      : "border-zinc-300 dark:border-white/15 bg-zinc-100 dark:bg-[#111113] text-zinc-600 dark:text-zinc-400"
                   }`}
                 >
                   <Icon size={15} />
                 </div>
 
                 {/* Card */}
-                <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-left transition-colors duration-200 hover:border-indigo-500/40 sm:p-7">
+                <div className="rounded-2xl border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] p-5 text-left transition-colors duration-200 hover:border-indigo-500/40 sm:p-7">
 
                   {/* Top Row */}
                   <div className="flex flex-wrap items-center justify-between gap-3">
@@ -81,7 +81,7 @@ export default function EducationSection() {
                     </span>
 
                     {item.current && (
-                      <span className="flex items-center gap-2 text-xs font-medium text-indigo-400">
+                      <span className="flex items-center gap-2 text-xs font-medium text-indigo-600 dark:text-indigo-400">
                         <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" />
                         Currently Studying
                       </span>
@@ -90,20 +90,20 @@ export default function EducationSection() {
 
                   {/* Title */}
                   <div className="mt-5">
-                    <h3 className="text-xl font-semibold tracking-tight text-white sm:text-2xl">
+                    <h3 className="text-xl font-semibold tracking-tight text-zinc-900 dark:text-white sm:text-2xl">
                       {item.degree}
                       <span className="ml-2 text-base font-normal text-zinc-500">
                         ({item.short})
                       </span>
                     </h3>
 
-                    <p className="mt-2 text-sm font-medium text-indigo-300 sm:text-base">
+                    <p className="mt-2 text-sm font-medium text-indigo-700 dark:text-indigo-300 sm:text-base">
                       {item.institute}
                     </p>
                   </div>
 
                   {/* Details */}
-                  <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xs text-zinc-400 sm:text-sm">
+                  <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xs text-zinc-600 dark:text-zinc-400 sm:text-sm">
                     <span className="flex items-center gap-2">
                       <CalendarDays size={15} className="text-zinc-500" />
                       {item.duration}
@@ -116,7 +116,7 @@ export default function EducationSection() {
                   </div>
 
                   {/* Description */}
-                  <p className="mt-5 max-w-2xl text-sm leading-7 text-zinc-400">
+                  <p className="mt-5 max-w-2xl text-sm leading-7 text-zinc-600 dark:text-zinc-400">
                     {item.description}
                   </p>
 

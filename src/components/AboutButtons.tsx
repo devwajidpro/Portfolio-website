@@ -18,7 +18,7 @@ const Button = () => {
       {/* Project Button — secondary */}
       <Link
         href="#Portfolio"
-        className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-zinc-200 transition-colors duration-200 hover:border-white/20 hover:bg-white/[0.06] sm:text-base"
+        className="flex items-center gap-2 rounded-lg border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] px-6 py-3 text-sm font-semibold text-zinc-700 dark:text-zinc-200 transition-colors duration-200 hover:border-zinc-300 dark:hover:border-white/20 hover:bg-zinc-900/[0.06] dark:bg-white/[0.06] sm:text-base"
       >
         View Projects
         <Code className="h-4 w-4" />
