@@ -2,107 +2,131 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    slug: "clavis",
-    logo: "/assets/projects/clavis.png",
-    logoSize: "small",
-    title: "Clavis",
-    subtitle: "Self-hosted OpenID Connect provider",
-    description: "An open-source identity platform where users sign up once and other apps add \"Continue with Clavis\" using the OpenID Connect authorization code flow with PKCE.",
-    technologies: ["TypeScript", "Express", "React", "MongoDB", "Mongoose", "Redis", "Vite", "Tailwind CSS"],
-    features: [
-      "OpenID Connect provider with PKCE, RS256 ID tokens, and a consent screen.",
-      "Email verification with 6-digit codes and per-device sessions.",
-      "Short-lived access tokens and rotating refresh tokens in HttpOnly cookies.",
-      "Developer page to register apps and manage connected apps.",
+    slug: "ai-resume-builder",
+    logo: "/assets/projects/resume-builder.png",
+    title: "AI Resume Builder",
+    subtitle: "AI-powered resume creation platform",
+
+    description:
+      "An AI-powered Resume Builder built with the MERN stack, enabling users to create, customize, and manage professional resumes using modern templates and AI-enhanced content. Integrated with Google Gemini AI to help users improve resume content and create professional CVs with ease.",
+
+    technologies: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "Gemini AI",
     ],
-    liveUrl: "https://clavis.abdulrdeveloper.me",
-    githubUrl: "https://github.com/abdulrdeveloper/clavis",
+
+    features: [
+      "Create professional resumes with an intuitive resume builder.",
+      "AI-powered content enhancement using Google Gemini AI.",
+      "Multiple modern and professional resume templates.",
+      "Edit and customize existing resumes.",
+      "Manage work experience, education, and skills.",
+      "Public resume sharing functionality.",
+      "Download completed resumes.",
+      "Responsive user interface for desktop, tablet, and mobile devices.",
+      "Centralized state management using Redux Toolkit.",
+      "Full-stack MERN architecture with MongoDB database.",
+    ],
+
+    liveUrl:
+      "https://resume-builder-eight-topaz-53.vercel.app/",
+
+    githubUrl:
+      "https://github.com/devwajidpro/Resume-builder",
+
     featured: true,
   },
+
   {
-    slug: "klar",
-    logo: "/assets/projects/klar.png",
-    logoSize: "small",
-    title: "Klar",
-    subtitle: "AI study assistant",
-    description: "An AI study assistant that lets students start chatting without signing in, with accounts for saving their conversations.",
-    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Mistral", "Groq"],
-    features: [
-      "Guest chat for getting started without an account.",
-      "Saved conversation history using PostgreSQL and Drizzle.",
-      "Multiple AI models with a fallback provider.",
-      "Custom authentication, email verification, and request validation.",
+    slug: "megablog",
+    logo: "/assets/projects/megablog.png",
+    title: "MegaBlog",
+    subtitle: "Full-stack blogging and content management platform",
+
+    description:
+      "MegaBlog is a modern blogging platform built with the MERN stack, allowing users to create, edit, publish, read, and manage blog posts through a clean and user-friendly interface. It integrates Appwrite for backend services and provides an organized content publishing experience with image upload functionality.",
+
+    technologies: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "Appwrite",
     ],
-    liveUrl: "https://klar.abdulrdeveloper.me",
-    githubUrl: "https://github.com/abdulrdeveloper/klar-AI",
+
+    features: [
+      "Create and publish blog posts.",
+      "Edit and update existing blog articles.",
+      "Delete blog posts and manage published content.",
+      "Upload and manage images for blog posts.",
+      "Read and explore published blog articles.",
+      "Appwrite integration for backend services.",
+      "Modern and responsive blogging interface.",
+      "Centralized state management using Redux Toolkit.",
+      "Full-stack MERN application architecture.",
+      "User-friendly content management experience.",
+    ],
+
+    liveUrl:
+      "https://appwriteblog-sage-eta.vercel.app/",
+
+    githubUrl:
+      "https://github.com/devwajidpro/appwriteblog",
+
     featured: true,
   },
+
   {
-    slug: "sonik",
-    logo: "/assets/projects/sonik.png",
-    title: "Sonik",
-    subtitle: "Music publishing & streaming",
-    description: "A full-stack music platform where independent artists publish their work and listeners discover, save, and stream tracks.",
-    technologies: ["React", "JavaScript", "Node.js", "Express", "MongoDB"],
-    features: [
-      "Track and album publishing for independent artists.",
-      "Audio playback and personal listener libraries.",
-      "Separate artist and listener dashboards with role-based access.",
-      "Express API with HTTP-only cookie authentication.",
+    slug: "portfolio-website",
+    logo: "/assets/projects/portfolio.png",
+    title: "Portfolio Website",
+    subtitle: "Modern personal portfolio and developer showcase",
+
+    description:
+      "A modern and responsive personal portfolio built to showcase my professional experience, technical skills, projects, and development journey as a Full Stack Developer. Developed using Next.js, React, TypeScript, and Tailwind CSS, featuring a premium dark-themed interface, smooth animations, interactive components, and SEO optimization to establish a strong professional online presence.",
+
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Geist Font",
+      "Lucide Icons",
+      "EmailJS",
     ],
-    liveUrl: "https://sonik.abdulrdeveloper.me",
-    githubUrl: "https://github.com/abdulrdeveloper/sonik",
-    featured: true,
-  },
-  {
-    slug: "glimpse",
-    logo: "/assets/projects/glimpse.png",
-    title: "Glimpse",
-    subtitle: "Image-first visual publishing",
-    description: "A photo-sharing application for publishing images and captions in a clean, distraction-free feed.",
-    technologies: ["React", "JavaScript", "Node.js", "Express", "MongoDB", "ImageKit"],
+
     features: [
-      "Responsive photo feed with optional captions.",
-      "Dedicated post creation and media upload workflow.",
-      "ImageKit integration for image delivery and transformations.",
-      "Light and dark themes with a Mongoose-backed REST API.",
+      "Modern responsive portfolio with a premium dark-themed design.",
+      "Professional introduction and developer profile.",
+      "Dedicated projects section showcasing development work.",
+      "Detailed project pages with technologies and features.",
+      "Technical skills and technology stack showcase.",
+      "Professional experience and career information.",
+      "Contact form integration using EmailJS.",
+      "Smooth animations and scroll-based reveal effects using Framer Motion.",
+      "Interactive UI components and modern navigation.",
+      "SEO-optimized metadata and Open Graph integration.",
+      "Structured data and search engine optimization.",
+      "Responsive layouts for desktop, tablet, and mobile devices.",
+      "Optimized performance, accessibility, and user experience.",
     ],
-    liveUrl: "https://glimpse.abdulrdeveloper.me",
-    githubUrl: "https://github.com/abdulrdeveloper/glimpse",
-    featured: true,
-  },
-  {
-    slug: "portfolio-template",
-    logo: "/assets/projects/portfolio-template.png",
-    title: "Portfolio Template",
-    subtitle: "Open-source developer portfolio",
-    description: "The complete source of this portfolio, published as a template. Clone it, replace the content files with your own details, and deploy a personal site with project pages, blog previews, and live GitHub activity.",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "React"],
-    features: [
-      "Editable content files for profile, projects, skills, and blog posts.",
-      "Individual project pages, dark mode, and a live GitHub contribution calendar.",
-      "SEO metadata, structured data, sitemap, and Open Graph cards.",
-      "Static export that deploys to Vercel or Netlify without a backend.",
-    ],
-    liveUrl: "https://abdulrdeveloper.me",
-    githubUrl: "https://github.com/abdulrdeveloper/abdul-portfolio-tamplate",
-    featured: true,
-  },
-  {
-    slug: "devscope",
-    logo: "/assets/projects/devscope.png",
-    title: "DevScope",
-    subtitle: "A dashboard for developers",
-    description: "A developer dashboard bringing together GitHub profile search, worldwide weather, and a collection of useful development tools.",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "FreeAPI", "Zod"],
-    features: [
-      "GitHub user and repository statistics search.",
-      "Weather lookup for locations around the world.",
-      "Curated developer tools in one dashboard.",
-      "Cookie-based authentication and validated API inputs.",
-    ],
-    liveUrl: "https://devscope.abdulrdeveloper.me",
-    githubUrl: "https://github.com/abdulrdeveloper/DevScope",
+
+    liveUrl:
+      "https://www.devwajidpro.com",
+
+    githubUrl:
+      "https://github.com/devwajidpro/Portfolio-website",
+
     featured: true,
   },
 ];
