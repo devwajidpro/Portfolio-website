@@ -32,11 +32,11 @@ export default function PortfolioSections() {
 
     return (
         <>
-        <ScrollReveal delay={0.2} className="mb-8 flex w-full justify-center">
+        <ScrollReveal delay={0.2} className="mb-6 flex w-full">
             <div
                 role="tablist"
                 aria-label="Portfolio sections"
-                className="flex w-full max-w-2xl items-stretch gap-1 rounded-xl border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] p-1.5 text-sm"
+                className="flex items-center gap-6 border-b border-zinc-200 pb-3 text-sm dark:border-white/10"
             >
                 {tabs.map((tab) => (
                     <button
@@ -44,10 +44,10 @@ export default function PortfolioSections() {
                         role="tab"
                         aria-selected={activeSection === tab.id}
                         onClick={() => setActiveSection(tab.id)}
-                        className={`flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-3 font-medium transition-colors duration-200 ${
+                        className={`flex items-center gap-2 transition-colors duration-200 ${
                             activeSection === tab.id
-                                ? "bg-indigo-600 text-white"
-                                : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-900/[0.05] dark:hover:bg-white/[0.05] hover:text-zinc-900 dark:hover:text-white"
+                                ? "font-semibold text-zinc-900 dark:text-white"
+                                : "text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white"
                         }`}
                     >
                         {tab.icon}
@@ -60,7 +60,7 @@ export default function PortfolioSections() {
         <div hidden={activeSection !== "Project"}>
             <ScrollReveal
                 delay={0.3}
-                className="flex flex-wrap justify-center items-stretch w-full mb-3 gap-4"
+                className="flex flex-wrap items-stretch w-full mb-3 gap-4"
             >
 
                 <ProjectCard
@@ -91,7 +91,7 @@ export default function PortfolioSections() {
         <div hidden={activeSection !== "Skills"}>
             <ScrollReveal
                 delay={0.3}
-                className="flex flex-wrap justify-center items-center w-full mb-3 gap-3"
+                className="flex flex-wrap items-center w-full mb-3 gap-2"
             >
                 { skills.map((skill) => (
                     <SkillsCard key={skill.title} image={skill.image} title={skill.title} />
@@ -103,7 +103,7 @@ export default function PortfolioSections() {
         <div hidden={activeSection !== "Education"}>
                 <ScrollReveal
                 delay={0.3}
-                className="flex flex-wrap justify-center items-center w-full mb-3 gap-6"
+                className="w-full mb-3"
             >
                 <EducationSection />
             </ScrollReveal>

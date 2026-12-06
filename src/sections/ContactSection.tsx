@@ -60,7 +60,7 @@ const socialLinks = [
 ];
 
 const inputClassName =
-  "w-full rounded-lg border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.04] dark:bg-white/[0.04] py-3 pl-10 pr-4 text-sm text-zinc-900 dark:text-white outline-none transition placeholder:text-zinc-500 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500";
+  "w-full rounded-lg border border-zinc-200 dark:border-white/10 bg-white dark:bg-[#0a0a0a] py-3 pl-10 pr-4 text-sm text-zinc-900 dark:text-white outline-none transition placeholder:text-zinc-500 focus:border-zinc-400 focus:ring-1 focus:ring-zinc-400";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -110,25 +110,25 @@ export default function ContactSection() {
   return (
     <section
       id="Contact"
-      className="scroll-mt-24 py-20 sm:py-24"
+      className="scroll-mt-6 py-16 sm:py-20"
     >
-      <div className="mx-auto w-full max-w-6xl px-6">
-        <div className="mx-auto max-w-5xl">
+      <div className="mx-auto w-full max-w-[660px] px-6">
+        <div className="mx-auto w-full">
 
           {/* Heading */}
           <ScrollReveal>
-            <div className="mb-6 text-center">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
+            <div className="mb-5">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-zinc-500">
                 Contact
               </p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-4xl">
+              <h2 className="mt-2 text-[21px] font-bold tracking-tight text-zinc-900 dark:text-white">
                 Contact Me
               </h2>
             </div>
           </ScrollReveal>
 
-          <ScrollReveal delay={0.1} className="mb-10 flex justify-center text-center">
-              <p className="max-w-2xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-base">
+          <ScrollReveal delay={0.1} className="mb-8">
+              <p className="max-w-xl text-[15px] leading-relaxed text-zinc-500">
                 Have a project in mind or looking for a Full Stack Developer?
                 Contact Wajid Ali to discuss web development projects,
                 collaborations, or freelance opportunities.
@@ -136,23 +136,23 @@ export default function ContactSection() {
           </ScrollReveal>
 
           {/* Main Card */}
-          <div className="mx-auto max-w-4xl rounded-2xl border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.02] dark:bg-white/[0.02] p-4 sm:p-6 md:p-8">
+          <div className="rounded-2xl bg-[#f5f5f5] p-5 dark:bg-[#171717] sm:p-6">
 
             {/* Card Heading */}
             <div className="mb-6 flex items-center justify-between">
               <ScrollReveal delay={0.2}>
-                <h3 className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-3xl">
+                <h3 className="text-[21px] font-bold tracking-tight text-zinc-900 dark:text-white">
                   Get in Touch
                 </h3>
 
-                <p className="mt-2 text-xs leading-6 text-zinc-600 dark:text-zinc-400 sm:text-sm">
+                <p className="mt-1 text-sm leading-6 text-zinc-500">
                   Have something to discuss? Send me a message and let&apos;s talk.
                 </p>
               </ScrollReveal>
 
               <Share2
-                size={28}
-                className="shrink-0 text-indigo-600 dark:text-indigo-400"
+                size={24}
+                className="shrink-0 text-zinc-500"
               />
             </div>
 
@@ -249,7 +249,7 @@ export default function ContactSection() {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="group flex w-full items-center justify-center gap-2 rounded-lg bg-indigo-600 py-3 text-sm font-semibold text-white transition duration-300 hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="group flex w-full items-center justify-center gap-2 rounded-lg bg-zinc-900 py-3 text-sm font-semibold text-white transition duration-300 hover:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
                 >
                   <Send
                     size={16}
@@ -290,11 +290,11 @@ export default function ContactSection() {
             <div className="my-7 border-t border-zinc-200 dark:border-white/10" />
 
             {/* Social Links */}
-            <div className="rounded-xl border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] p-4 sm:p-5">
+            <div className="rounded-xl border border-zinc-200 bg-white p-4 dark:border-white/10 dark:bg-[#0a0a0a] sm:p-5">
 
               <ScrollReveal delay={0.7}>
                 <h4 className="mb-5 flex items-center gap-2 text-base font-semibold text-zinc-900 dark:text-white">
-                  <span className="h-0.5 w-5 bg-indigo-500" />
+                  <span className="h-0.5 w-5 bg-zinc-400" />
                   Connect With Me
                 </h4>
               </ScrollReveal>
@@ -311,7 +311,7 @@ export default function ContactSection() {
                       aria-label={`Visit Wajid Ali's ${social.name === "Let's Connect" ? "LinkedIn" : social.name } profile`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group flex items-center gap-3 rounded-lg border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] p-3 transition duration-300 hover:border-indigo-500/40 hover:bg-zinc-900/[0.06] dark:bg-white/[0.06]"
+                      className="group flex items-center gap-3 rounded-lg border border-zinc-200 bg-white p-3 transition duration-300 hover:border-zinc-300 hover:bg-zinc-900/[0.03] dark:border-white/10 dark:bg-[#0a0a0a] dark:hover:border-white/20 dark:hover:bg-white/[0.03]"
                     >
 
                       <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg ${social.bg} ${social.color}`}>
@@ -319,7 +319,7 @@ export default function ContactSection() {
                       </div>
 
                       <div className="min-w-0">
-                        <p className="text-sm font-semibold text-zinc-700 dark:text-zinc-200 transition group-hover:text-indigo-700 dark:group-hover:text-indigo-700 dark:hover:text-indigo-300">
+                        <p className="text-sm font-semibold text-zinc-700 transition group-hover:text-zinc-900 dark:text-zinc-200 dark:group-hover:text-white">
                           {social.name}
                         </p>
 

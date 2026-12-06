@@ -45,87 +45,61 @@ const education = [
 
 export default function EducationSection() {
   return (
-    <section id="education" className="relative">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+    <section id="education">
+      {/* Flat list — hairline separation, no boxed cards. */}
+      <div className="relative ml-1 border-l border-zinc-200 dark:border-white/10">
 
-        {/* Timeline */}
-        <div className="relative ml-2 border-l border-zinc-200 dark:border-white/10 sm:ml-3">
+        {education.map((item) => {
+          const Icon = item.icon;
 
-          {education.map((item, index) => {
-            const Icon = item.icon;
+          return (
+            <article
+              key={item.degree}
+              className="relative border-b border-zinc-200 pb-6 pl-6 pt-6 first:pt-0 last:border-b-0 last:pb-0 dark:border-white/10"
+            >
+              {/* Timeline Marker */}
+              <div className="absolute -left-[15px] top-6 flex h-7 w-7 items-center justify-center rounded-full border border-zinc-200 bg-[#fafafa] text-zinc-500 first:top-0 dark:border-white/10 dark:bg-[#0a0a0a] dark:text-zinc-400">
+                <Icon size={14} />
+              </div>
 
-            return (
-              <article
-                key={item.degree}
-                className="group relative pb-12 pl-8 last:pb-0 sm:pl-12"
-              >
-                {/* Timeline Marker */}
-                <div
-                  className={`absolute -left-[17px] top-0 flex h-8 w-8 items-center justify-center rounded-full border ${
-                    item.current
-                      ? "border-indigo-400 bg-indigo-500/15 text-indigo-700 dark:text-indigo-300"
-                      : "border-zinc-300 dark:border-white/15 bg-zinc-100 dark:bg-[#111113] text-zinc-600 dark:text-zinc-400"
-                  }`}
-                >
-                  <Icon size={15} />
-                </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h3 className="text-base font-semibold tracking-tight text-zinc-900 dark:text-white">
+                  {item.degree}
+                  <span className="ml-2 text-sm font-normal text-zinc-500">
+                    ({item.short})
+                  </span>
+                </h3>
 
-                {/* Card */}
-                <div className="rounded-2xl border border-zinc-200 dark:border-white/10 bg-zinc-900/[0.03] dark:bg-white/[0.03] p-5 text-left transition-colors duration-200 hover:border-indigo-500/40 sm:p-7">
+                {item.current && (
+                  <span className="flex items-center gap-1.5 text-xs font-medium text-zinc-500">
+                    <span className="h-1.5 w-1.5 rounded-full bg-zinc-400" />
+                    Currently Studying
+                  </span>
+                )}
+              </div>
 
-                  {/* Top Row */}
-                  <div className="flex flex-wrap items-center justify-between gap-3">
+              <p className="mt-1 text-sm font-medium text-zinc-700 dark:text-zinc-200">
+                {item.institute}
+              </p>
 
-                    <span className="text-xs font-medium tracking-wide text-zinc-500">
-                      {String(index + 1).padStart(2, "0")} / EDUCATION
-                    </span>
+              <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-xs text-zinc-500">
+                <span className="flex items-center gap-1.5">
+                  <CalendarDays size={13} />
+                  {item.duration}
+                </span>
 
-                    {item.current && (
-                      <span className="flex items-center gap-2 text-xs font-medium text-indigo-600 dark:text-indigo-400">
-                        <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" />
-                        Currently Studying
-                      </span>
-                    )}
-                  </div>
+                <span className="flex items-center gap-1.5">
+                  <MapPin size={13} />
+                  {item.location}
+                </span>
+              </div>
 
-                  {/* Title */}
-                  <div className="mt-5">
-                    <h3 className="text-xl font-semibold tracking-tight text-zinc-900 dark:text-white sm:text-2xl">
-                      {item.degree}
-                      <span className="ml-2 text-base font-normal text-zinc-500">
-                        ({item.short})
-                      </span>
-                    </h3>
-
-                    <p className="mt-2 text-sm font-medium text-indigo-700 dark:text-indigo-300 sm:text-base">
-                      {item.institute}
-                    </p>
-                  </div>
-
-                  {/* Details */}
-                  <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xs text-zinc-600 dark:text-zinc-400 sm:text-sm">
-                    <span className="flex items-center gap-2">
-                      <CalendarDays size={15} className="text-zinc-500" />
-                      {item.duration}
-                    </span>
-
-                    <span className="flex items-center gap-2">
-                      <MapPin size={15} className="text-zinc-500" />
-                      {item.location}
-                    </span>
-                  </div>
-
-                  {/* Description */}
-                  <p className="mt-5 max-w-2xl text-sm leading-7 text-zinc-600 dark:text-zinc-400">
-                    {item.description}
-                  </p>
-
-                </div>
-              </article>
-            );
-          })}
-        </div>
-
+              <p className="mt-2 max-w-xl text-sm leading-relaxed text-zinc-500">
+                {item.description}
+              </p>
+            </article>
+          );
+        })}
       </div>
     </section>
   );

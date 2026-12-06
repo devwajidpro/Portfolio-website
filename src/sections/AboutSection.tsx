@@ -8,21 +8,21 @@ const AboutSection = () => {
   return (
     <section
       id="About"
-      className="scroll-mt-24 py-20 sm:py-24"
+      className="scroll-mt-6 border-b border-zinc-200 py-16 dark:border-white/10 sm:py-20"
     >
-      <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-6 px-6 text-center">
+      <div className="mx-auto flex w-full max-w-[660px] flex-col items-start gap-5 px-6">
         <ScrollReveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-zinc-500">
             About
           </p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-4xl">
+          <h2 className="mt-2 text-[21px] font-bold tracking-tight text-zinc-900 dark:text-white">
             About Me
           </h2>
         </ScrollReveal>
 
         <ScrollReveal delay={0.1}>
-          <p className="max-w-2xl text-base leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-lg">
-            I&apos;m <span className="font-medium text-zinc-700 dark:text-zinc-200">Wajid Ali</span>,
+          <p className="max-w-xl text-[15px] leading-relaxed text-zinc-500">
+            I&apos;m <span className="font-medium text-zinc-900 dark:text-white">Wajid Ali</span>,
             a Full Stack Developer focused on building modern and scalable
             web applications. I work with Next.js, React, JavaScript,
             TypeScript, Node.js, and MongoDB to create responsive user
@@ -35,7 +35,7 @@ const AboutSection = () => {
           <Button />
         </ScrollReveal>
 
-        <ScrollReveal delay={0.3} className="flex w-full flex-wrap items-stretch justify-center gap-4">
+        <ScrollReveal delay={0.3} className="flex w-full flex-col gap-px overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-200 dark:border-white/10 dark:bg-white/10">
           <AboutCard
             icon={<Code2 />}
             number={3}

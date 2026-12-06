@@ -29,7 +29,7 @@ export default function OpengraphImage() {
           style={{
             width: 72,
             height: 6,
-            background: "#4f46e5",
+            background: "#fafafa",
             borderRadius: 3,
             marginBottom: 32,
           }}
@@ -41,7 +41,7 @@ export default function OpengraphImage() {
           style={{
             fontSize: 46,
             fontWeight: 600,
-            color: "#818cf8",
+            color: "#a3a3a3",
             marginTop: 16,
           }}
         >

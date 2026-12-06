@@ -21,9 +21,9 @@ export default function ScrollReveal({
 
   return (
     <motion.div
-      initial={shouldReduceMotion ? false : { opacity: 0, y: 60 }}
+      initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false, amount: 0.2 }}
+      viewport={{ once: true, amount: 0.2 }}
       transition={{
         duration: shouldReduceMotion ? 0 : duration,
         delay: shouldReduceMotion ? 0 : delay,
