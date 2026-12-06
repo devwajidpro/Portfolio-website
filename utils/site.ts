@@ -1,8 +1,8 @@
 import type { NavItem, SocialLink } from "@/types";
 
-const name = "Abdul Rahman";
-const handle = "abdulrdeveloper";
-const email = "hire@abdulrdeveloper.me";
+const name = "Wajid Ali";
+const handle = "devwajidpro";
+const email = "devwajidpro@gmail.com";
 const jobTitle = "Full Stack Developer";
 const city = "Sheikhupura";
 const country = "Pakistan";
@@ -13,8 +13,8 @@ export const siteConfig = {
   handle,
   title: `${name} | ${jobTitle}`,
   description: `Self-taught full stack developer and Computer Science student from ${city}, ${country}. Building web applications with React, Next.js, TypeScript, and Node.js.`,
-  url: "https://abdulrdeveloper.me",
-  blogUrl: "https://blog.abdulrdeveloper.me",
+  url: "https://www.devwajidpro.com",
+  blogUrl: "https://blog.devwajidpro.com",
   ogImage: "/og-image.png",
   email,
   jobTitle,
@@ -41,5 +41,5 @@ export const socialLinks: SocialLink[] = [
   { name: "X", url: siteConfig.socialProfiles.x },
   { name: "Hashnode", url: siteConfig.blogUrl },
   { name: "Email", url: siteConfig.socialProfiles.email },
-  { name: "CV", url: "/Abdul_Rahman_CV.pdf" },
+  { name: "CV", url: "/Wajid_Ali_CV.pdf" },
 ];
