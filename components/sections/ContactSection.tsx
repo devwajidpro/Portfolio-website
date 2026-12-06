@@ -12,6 +12,8 @@ const icons: Record<SocialLink["name"], ReactNode> = {
   Instagram: <><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" strokeWidth="1.8" /><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="1.8" /><circle cx="17.5" cy="6.5" r="1.1" /></>,
   CV: <><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" /><path d="M14 3v6h6M12 12v6m-3-3 3 3 3-3" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></>,
   WhatsApp: <><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.6A8.5 8.5 0 1 1 20.5 11.5Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" /><path d="M8.2 7.2c-.5 0-1 .8-1 1.6 0 2.3 3.8 6.2 6.3 6.2.8 0 1.9-.6 1.9-1.1 0-.3-1.7-1.2-2-1.2-.3 0-.7.7-1 .7-.9 0-3-2-3-2.9 0-.3.6-.7.6-1 0-.3-.9-2.3-1.3-2.3h-.5Z" /></>,
+  Fiverr: <path d="M4.5 8.5H2V6h2.5V5c0-3.1 1.8-5 4.8-5H12v2.8H9.7c-1.2 0-1.8.6-1.8 1.8V6h4.6v2.5H7.9V21H4.5V8.5ZM14 8.5h3.4V21H14V8.5ZM15.7 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Z" />,  
+  Upwork: <path d="M17.5 6.2c-1.7 0-3.2.9-4.2 2.3-.8-1.2-1.4-2.5-1.7-3.7H8.8v6.1c0 1.5-1.2 2.7-2.7 2.7S3.4 12.4 3.4 11V4.8H.6V11c0 3 2.5 5.5 5.5 5.5s5.5-2.5 5.5-5.5v-.7c.5.8 1 1.5 1.6 2.2l-1.4 7.5h2.9l1-5.5c.6.3 1.3.5 2 .5 2.6 0 4.7-2.1 4.7-4.7s-2.3-4.1-4.9-4.1Zm0 6.8c-.6 0-1.2-.2-1.8-.6l.3-1.4c.4-1.3 1.1-2 2-2 .9 0 1.7.8 1.7 2s-.9 2-2.2 2Z" />,
 };
 
 export function ContactSection() {

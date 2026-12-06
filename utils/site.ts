@@ -25,6 +25,8 @@ export const siteConfig = {
     linkedin: `https://linkedin.com/in/${handle}`,
     x: `https://x.com/${handle}`,
     instagram: `https://www.instagram.com/${handle}/`,
+    upwork: `https://www.upwork.com/freelancers/~01756bc606e240601e`,
+    fiverr: `https://www.fiverr.com/${handle}`,
     email: `mailto:${email}`,
   },
 };
@@ -41,5 +43,7 @@ export const socialLinks: SocialLink[] = [
   { name: "X", url: siteConfig.socialProfiles.x },
   { name: "Hashnode", url: siteConfig.blogUrl },
   { name: "Email", url: siteConfig.socialProfiles.email },
+  { name: "Fiverr", url: siteConfig.socialProfiles.fiverr },
+  { name: "Upwork", url: siteConfig.socialProfiles.upwork },
   { name: "CV", url: "/Wajid_Ali_CV.pdf" },
 ];

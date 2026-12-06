@@ -21,7 +21,7 @@ export interface BlogPost {
 }
 
 export interface SocialLink {
-  name: "GitHub" | "LinkedIn" | "X" | "Hashnode" | "Instagram" | "WhatsApp" | "Email" | "CV";
+  name: "GitHub" | "LinkedIn" | "X" | "Hashnode" | "Instagram" | "WhatsApp" | "Email" | "CV" | "Fiverr" | "Upwork";
   url: string;
 }
 
