@@ -5,7 +5,6 @@ import {
   HeroSection,
   AboutSection,
   FeaturedProjectsSection,
-  ExperienceSection,
   EducationSection,
   WritingSection,
   ContactSection,
@@ -22,8 +21,6 @@ export default function Home() {
         <GitHubActivity />
         <hr className="border-t border-border" role="separator" />
         <FeaturedProjectsSection />
-        <hr className="border-t border-border" role="separator" />
-        <ExperienceSection />
         <hr className="border-t border-border" role="separator" />
         <EducationSection />
         <hr className="border-t border-border" role="separator" />

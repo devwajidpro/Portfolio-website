@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SectionHeader } from "@/components/Layout";
 import { Badge } from "@/components/Badge";
-import { biography, internship, skills } from "@/utils/profile";
+import { biography, skills } from "@/utils/profile";
 import { projects } from "@/utils/projects";
 import { siteConfig } from "@/utils/site";
 
@@ -19,7 +19,6 @@ export function AboutSection() {
           <time dateTime={biography.codingStartDate}>{biography.codingStartLabel}</time>, I&apos;ve focused on building web applications and strengthening my understanding of backend development, databases, and API design.
         </p>
         <p>
-          I currently work remotely as a {internship.role} at {internship.company}.
           {featuredProject ? (
             <>
               {" "}My featured open-source project,{" "}

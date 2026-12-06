@@ -1,32 +1,23 @@
 export const biography = {
-  age: 18,
+  age: 19,
   studyStage: "third semester",
-  codingStartDate: "2025-04",
-  codingStartLabel: "April 2025",
-  featuredProjectSlug: "klar",
-  featuredProjectSummary: "an AI study assistant for students",
+  codingStartDate: "2025-08",
+  codingStartLabel: "August 2025",
+  featuredProjectSlug: "ai-resume-builder",
+  featuredProjectSummary: "an AI-powered resume builder for creating professional resumes.",
 };
 
 export const skills = [
   { category: "Languages", tools: ["TypeScript", "JavaScript", "SQL"] },
   { category: "Frontend", tools: ["React", "Next.js", "Tailwind CSS"] },
-  { category: "Backend", tools: ["Node.js", "Express", "REST APIs", "WebSockets", "Zod"] },
-  { category: "Auth & Security", tools: ["OAuth 2.0", "OpenID Connect", "JWT", "RBAC"] },
-  { category: "Databases & ORMs", tools: ["PostgreSQL", "MongoDB", "Redis", "Drizzle", "Prisma", "Mongoose"] },
+  { category: "Backend", tools: ["Node.js", "Express", "REST APIs", "Zod"] },
+  { category: "Auth & Security", tools: ["OAuth 2.0", "OpenID Connect", "JWT"] },
+  { category: "Databases & ORMs", tools: ["PostgreSQL", "MongoDB", "Prisma", "Mongoose"] },
   { category: "AI & Integrations", tools: ["Mistral", "Groq", "Resend", "ImageKit", "Cloudinary"] },
   { category: "Testing", tools: ["Jest", "Vitest"] },
-  { category: "DevOps & Tooling", tools: ["Docker", "Linux", "Git", "Vite", "Postman", "Vercel", "Render", "Heroku"] },
+  { category: "DevOps & Tooling", tools: ["Git", "Vite", "Postman", "Vercel", "Render", "Heroku"] },
 ];
 
-export const internship = {
-  company: "Spurvance Labs",
-  logo: "/assets/companies/spurvance-labs.webp",
-  role: "Full Stack Developer Intern",
-  period: "1 Oct 2026 – Present",
-  duration: "3-month internship",
-  startDate: "2026-10-01",
-  location: "Remote",
-};
 
 export const education = [
   {
@@ -39,10 +30,10 @@ export const education = [
   },
   {
     title: "Intermediate",
-    logo: "/assets/education/government-graduate-college.png",
-    logoAlt: "Government Graduate College, Sheikhupura",
-    institution: "Government Graduate College, Sheikhupura",
-    period: "2022 – 2024",
+    logo: "/assets/education/superior.png",
+    logoAlt: "Superior College, Sheikhupura",
+    institution: "Superior College, Sheikhupura",
+    period: "2023 – 2025",
     description: "Completed higher secondary education before focusing on full-stack web development.",
   },
 ];
