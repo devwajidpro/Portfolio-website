@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Architecture & Code Flow Guide | Abdul Rahman Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --card-bg: #121215;
+      --card-border: #27272a;
+      --card-hover: #1c1c20;
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --accent: #e4e4e7;
+      --accent-muted: #3f3f46;
+      --badge-bg: #27272a;
+      --badge-text: #d4d4d8;
+      --code-bg: #18181b;
+      --line-height: 1.65;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: var(--line-height);
+      padding: 2.5rem 1.25rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border-radius: 9999px;
+      margin-bottom: 1rem;
+      border: 1px solid var(--card-border);
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.75rem;
+    }
+
+    p.subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 70ch;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 2.5rem 0 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 1.75rem 0 0.75rem;
+      color: var(--text-main);
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .mermaid-container {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      overflow-x: auto;
+    }
+
+    .mermaid {
+      display: flex;
+      justify-content: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      text-align: left;
+      margin-top: 1rem;
+    }
+
+    th, td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    th {
+      background: #18181b;
+      color: var(--text-main);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.825rem;
+      background: var(--code-bg);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      border: 1px solid var(--card-border);
+      color: #e4e4e7;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid var(--card-border);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .quick-item {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+
+    .quick-item strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .quick-item span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      display: block;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--card-border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge-pill">Developer Architecture Guide</span>
+      <h1>Abdul Rahman Portfolio — System Guide</h1>
+      <p class="subtitle">
+        A complete, standalone architecture reference detailing the request lifecycle, sub-routes (<code>/blog</code>, <code>/projects</code>, <code>/projects/[slug]</code>), component assembly, data pipelines, and file relationships.
+      </p>
+    </header>
+
+    <main>
+      <!-- SECTION 1: END-TO-END REQUEST LIFECYCLE -->
+      <section>
+        <h2>1. Global Application Lifecycle & Route Resolution</h2>
+        <p>
+          Every incoming HTTP request first passes through the Root Shell (<code>app/layout.tsx</code>). Next.js evaluates the requested path and mounts the matching route component inside <code>&lt;main id="main-content"&gt;</code> while keeping the Navbar, Theme Provider, and Footer persistent.
+        </p>
+
+        <div class="mermaid-container">
+          <pre class="mermaid">
+flowchart TD
+    User(["Client Request"]) --> RootLayout["app/layout.tsx<br/>(RootLayout Shell)"]
+    
+    subgraph PersistentShell ["Persistent Shell (Active for Every Page)"]
+        RootLayout --> GlobalCSS["app/globals.css<br/>(Tailwind v4 & Noise)"]
+        RootLayout --> ThemeProvider["next-themes ThemeProvider<br/>(Dark / Light Class)"]
+        RootLayout --> StickyHeader["components/Header.tsx<br/>(Logo, NavLinks, ThemeToggle)"]
+        RootLayout --> MainContent["main#main-content<br/>(Active Page Viewport)"]
+        RootLayout --> Footer["Footer<br/>(Copyright & Tagline)"]
+        RootLayout --> SEO["utils/seo.tsx<br/>(WebSite & Person Schemas)"]
+    end
+
+    MainContent --> RouterBranch{"URL Path Evaluator"}
+
+    RouterBranch -->|"GET /"| HomeRoute["app/page.tsx<br/>(Home Page with 8 Sections)"]
+    RouterBranch -->|"GET /projects"| ProjectsRoute["app/projects/page.tsx<br/>(Full Projects Catalog)"]
+    RouterBranch -->|"GET /projects/[slug]"| DynamicProjectRoute["app/projects/[slug]/page.tsx<br/>(Static Case Study Page)"]
+    RouterBranch -->|"GET /blog"| BlogRoute["app/blog/page.tsx<br/>(Full Blog Articles List)"]
+    RouterBranch -->|"Unknown Path"| NotFoundRoute["app/not-found.tsx<br/>(Custom 404 View)"]
+          </pre>
+        </div>
+      </section>
+
+      <!-- SECTION 2: SUB-ROUTES ARCHITECTURE (PROJECTS, SLUG, BLOG) -->
+      <section>
+        <h2>2. Sub-Routes Architecture (<code>/projects</code>, <code>/projects/[slug]</code>, <code>/blog</code>)</h2>
+        <p>
+          Beyond the home page, the application features dedicated sub-routes for software projects, dynamic case studies, and blog posts. Here is how data and components connect into each sub-route:
+        </p>
+
+        <div class="mermaid-container">
+          <pre class="mermaid">
+flowchart TD
+    subgraph SubRouteProjects ["Route: /projects (app/projects/page.tsx)"]
+        P_Page["app/projects/page.tsx"]
+        P_Data["utils/projects.ts<br/>(projects array)"]
+        P_Grid["components/ProjectGrid.tsx<br/>(2-Column Project Cards)"]
+        P_SEO["utils/seo.tsx<br/>(getProjectsCollectionSchema)"]
+        
+        P_Data --> P_Grid --> P_Page
+        P_SEO --> P_Page
+    end
+
+    subgraph SubRouteSlug ["Dynamic Route: /projects/[slug] (app/projects/[slug]/page.tsx)"]
+        S_Page["app/projects/[slug]/page.tsx"]
+        S_Data["utils/projects.ts<br/>(Project details by slug)"]
+        S_StaticParams["generateStaticParams()<br/>(Pre-renders: klar, sonik, glimpse, devscope)"]
+        S_Meta["generateMetadata()<br/>(Dynamic Title, OpenGraph & Canonical)"]
+        S_Badge["components/Badge.tsx<br/>(Tech Stack Pills)"]
+        S_Icons["utils/tech-icons.ts<br/>(SVG Icon Mapping)"]
+        S_SEO["utils/seo.tsx<br/>(getProjectSchema & Breadcrumb)"]
+        
+        S_Data --> S_StaticParams --> S_Page
+        S_Data --> S_Meta --> S_Page
+        S_Data --> S_Page
+        S_Icons --> S_Badge --> S_Page
+        S_SEO --> S_Page
+    end
+
+    subgraph SubRouteBlog ["Route: /blog (app/blog/page.tsx)"]
+        B_Page["app/blog/page.tsx"]
+        B_Data["utils/blog.ts<br/>(blogPosts array)"]
+        B_Card["components/BlogCard.tsx<br/>(Article Card + Date Format)"]
+        B_Site["utils/site.ts<br/>(blogUrl: Hashnode Link)"]
+        B_SEO["utils/seo.tsx<br/>(getBlogCollectionSchema)"]
+        
+        B_Data --> B_Card --> B_Page
+        B_Site --> B_Page
+        B_SEO --> B_Page
+    end
+          </pre>
+        </div>
+
+        <div class="grid-2">
+          <div class="quick-item">
+            <strong>How Dynamic Project SSG Works (<code>/projects/[slug]</code>)</strong>
+            <span>
+              1. <code>generateStaticParams()</code> reads all project slugs from <code>utils/projects.ts</code> and builds static HTML for each at build time.<br/>
+              2. <code>dynamicParams = false</code> ensures invalid slugs immediately return the 404 page.<br/>
+              3. <code>generateMetadata()</code> automatically sets the document title (e.g., <em>"Klar | Abdul Rahman"</em>) and OpenGraph tags.<br/>
+              4. Features list with custom SVG checkmarks and Tech Stack Badges rendered using <code>components/Badge.tsx</code>.
+            </span>
+          </div>
+          <div class="quick-item">
+            <strong>How Projects & Blog Catalogs Work (<code>/projects</code> & <code>/blog</code>)</strong>
+            <span>
+              1. <code>app/projects/page.tsx</code> loads all projects and feeds them into <code>components/ProjectGrid.tsx</code>.<br/>
+              2. <code>app/blog/page.tsx</code> iterates over <code>utils/blog.ts</code> to render <code>BlogCard.tsx</code> components.<br/>
+              3. Each blog card uses <code>formatDate()</code> from <code>utils/helpers.ts</code> to format UTC publication dates and links directly to Hashnode.
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: HOME PAGE COMPONENT PIPELINE -->
+      <section>
+        <h2>3. Home Page Component Pipeline (<code>app/page.tsx</code>)</h2>
+        <p>
+          Data is completely decoupled from UI presentation. Content definitions reside inside <code>utils/</code> and <code>services/</code>, feeding directly into modular section components assembled inside <code>app/page.tsx</code>.
+        </p>
+
+        <div class="mermaid-container">
+          <pre class="mermaid">
+flowchart LR
+    subgraph DataSources ["Data Sources & Services"]
+        SiteData["utils/site.ts<br/>(Profile, Links, Handle)"]
+        ProfileData["utils/profile.ts<br/>(Bio, Timeline, Skills)"]
+        ProjectsData["utils/projects.ts<br/>(Project Showcase Array)"]
+        BlogData["utils/blog.ts<br/>(Article Metadata)"]
+        GithubService["services/github.ts<br/>(REST & Contributions API)"]
+        TechIcons["utils/tech-icons.ts<br/>(SVG Icon Maps)"]
+    end
+
+    subgraph Components ["Component Layer"]
+        HeroComp["components/sections/HeroSection.tsx"]
+        AboutComp["components/sections/AboutSection.tsx"]
+        BadgeComp["components/Badge.tsx"]
+        ActivityComp["components/GitHubActivity.tsx"]
+        GridComp["components/ProjectGrid.tsx"]
+        FeatComp["components/sections/FeaturedProjectsSection.tsx"]
+        ExpComp["components/sections/ExperienceSection.tsx"]
+        EduComp["components/sections/EducationSection.tsx"]
+        CardComp["components/BlogCard.tsx"]
+        WritingComp["components/sections/WritingSection.tsx"]
+        ContactComp["components/sections/ContactSection.tsx"]
+    end
+
+    subgraph TargetPage ["Page Target"]
+        HomePage["app/page.tsx"]
+    end
+
+    SiteData --> HeroComp
+    SiteData --> AboutComp
+    SiteData --> ContactComp
+
+    ProfileData --> AboutComp
+    ProfileData --> ExpComp
+    ProfileData --> EduComp
+
+    TechIcons --> BadgeComp
+    BadgeComp --> AboutComp
+
+    ProjectsData --> GridComp
+    GridComp --> FeatComp
+
+    GithubService --> ActivityComp
+
+    BlogData --> CardComp
+    CardComp --> WritingComp
+
+    HeroComp --> HomePage
+    AboutComp --> HomePage
+    ActivityComp --> HomePage
+    FeatComp --> HomePage
+    ExpComp --> HomePage
+    EduComp --> HomePage
+    WritingComp --> HomePage
+    ContactComp --> HomePage
+          </pre>
+        </div>
+      </section>
+
+      <!-- SECTION 4: FILE CONNECTION DIRECTORY -->
+      <section>
+        <h2>4. Complete File Connection Directory</h2>
+        <p>Comprehensive reference detailing dependencies, categories, and render outputs across the codebase.</p>
+
+        <div class="card" style="padding: 0; overflow: hidden;">
+          <table>
+            <thead>
+              <tr>
+                <th>Component / File</th>
+                <th>Category</th>
+                <th>Dependencies (Imports)</th>
+                <th>Render Output</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>app/layout.tsx</code></td>
+                <td><span class="tag">Root Shell</span></td>
+                <td><code>globals.css</code>, <code>Header.tsx</code>, <code>site.ts</code>, <code>seo.tsx</code></td>
+                <td>Persistent document wrapper (HTML, head, fonts, navbar, footer)</td>
+              </tr>
+              <tr>
+                <td><code>app/page.tsx</code></td>
+                <td><span class="tag">Landing Route</span></td>
+                <td><code>components/sections</code>, <code>GitHubActivity.tsx</code>, <code>seo.tsx</code></td>
+                <td>Assembles all 8 landing sections in a clean 38-line component</td>
+              </tr>
+              <tr>
+                <td><code>app/projects/page.tsx</code></td>
+                <td><span class="tag">Catalog Route</span></td>
+                <td><code>ProjectGrid.tsx</code>, <code>projects.ts</code>, <code>site.ts</code>, <code>seo.tsx</code></td>
+                <td>Full catalog of software projects with collection metadata</td>
+              </tr>
+              <tr>
+                <td><code>app/projects/[slug]/page.tsx</code></td>
+                <td><span class="tag">Dynamic Route</span></td>
+                <td><code>Badge.tsx</code>, <code>projects.ts</code>, <code>site.ts</code>, <code>seo.tsx</code></td>
+                <td>Statically pre-rendered case study with features, live demo, and tech badges</td>
+              </tr>
+              <tr>
+                <td><code>app/blog/page.tsx</code></td>
+                <td><span class="tag">Catalog Route</span></td>
+                <td><code>BlogCard.tsx</code>, <code>blog.ts</code>, <code>site.ts</code>, <code>seo.tsx</code></td>
+                <td>List of articles linking out to the Hashnode publication</td>
+              </tr>
+              <tr>
+                <td><code>components/Header.tsx</code></td>
+                <td><span class="tag">Navigation</span></td>
+                <td><code>utils/site.ts</code>, <code>next-themes</code>, <code>next/navigation</code></td>
+                <td>Sticky blurred header with active route styling & theme toggle</td>
+              </tr>
+              <tr>
+                <td><code>sections/HeroSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>public/avatar.png</code>, <code>utils/site.ts</code></td>
+                <td>Avatar image, name, title reveal animation, bio, and CTA links</td>
+              </tr>
+              <tr>
+                <td><code>sections/AboutSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>profile.ts</code>, <code>projects.ts</code>, <code>Badge.tsx</code></td>
+                <td>Career summary, degree status, and categorized tech stack badges</td>
+              </tr>
+              <tr>
+                <td><code>components/GitHubActivity.tsx</code></td>
+                <td><span class="tag">Client Widget</span></td>
+                <td><code>services/github.ts</code>, <code>site.ts</code>, <code>Layout.tsx</code></td>
+                <td>Live follower count and 365-day SVG/CSS contribution grid</td>
+              </tr>
+              <tr>
+                <td><code>components/ProjectGrid.tsx</code></td>
+                <td><span class="tag">UI Widget</span></td>
+                <td><code>types/index.ts</code> (Project interface)</td>
+                <td>2-column grid rendering project cards with logos and subtitles</td>
+              </tr>
+              <tr>
+                <td><code>components/BlogCard.tsx</code></td>
+                <td><span class="tag">UI Widget</span></td>
+                <td><code>types/index.ts</code>, <code>utils/helpers.ts</code> (formatDate)</td>
+                <td>Interactive card with title, description, formatted date, and arrow icon</td>
+              </tr>
+              <tr>
+                <td><code>components/Badge.tsx</code></td>
+                <td><span class="tag">UI Widget</span></td>
+                <td><code>utils/tech-icons.ts</code>, SVG files in <code>public/assets/tech/</code></td>
+                <td>Pill badge with technology logo and fallback code icon</td>
+              </tr>
+              <tr>
+                <td><code>sections/FeaturedProjectsSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>projects.ts</code>, <code>ProjectGrid.tsx</code></td>
+                <td>Top 4 featured projects cards + "View all projects" button</td>
+              </tr>
+              <tr>
+                <td><code>sections/ExperienceSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>profile.ts</code> (internship object)</td>
+                <td>Timeline card displaying role, period, duration, and company logo</td>
+              </tr>
+              <tr>
+                <td><code>sections/EducationSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>profile.ts</code> (education array)</td>
+                <td>Academic background cards for BS CS and Intermediate credentials</td>
+              </tr>
+              <tr>
+                <td><code>sections/WritingSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>utils/blog.ts</code>, <code>BlogCard.tsx</code></td>
+                <td>Latest 3 published technical articles linking directly to Hashnode</td>
+              </tr>
+              <tr>
+                <td><code>sections/ContactSection.tsx</code></td>
+                <td><span class="tag">Landing Section</span></td>
+                <td><code>utils/site.ts</code> (socialLinks array)</td>
+                <td>Direct outreach prompt and 8 accessible SVG social/profile icons</td>
+              </tr>
+              <tr>
+                <td><code>services/github.ts</code></td>
+                <td><span class="tag">Service</span></td>
+                <td>GitHub Public API & Contributions Proxy</td>
+                <td>Async fetch utilities returning follower counts and calendar JSON</td>
+              </tr>
+              <tr>
+                <td><code>types/index.ts</code></td>
+                <td><span class="tag">Types</span></td>
+                <td>TypeScript Interfaces</td>
+                <td>Type contracts for Project, BlogPost, SocialLink, and NavItem</td>
+              </tr>
+              <tr>
+                <td><code>types/styles.d.ts</code></td>
+                <td><span class="tag">Ambient Types</span></td>
+                <td>TypeScript CSS Module Declaration</td>
+                <td>Suppresses TypeScript compiler errors for side-effect CSS imports</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 5: CONTENT MAINTENANCE CHEATSHEET -->
+      <section>
+        <h2>5. Content Maintenance Cheatsheet</h2>
+        <p>Reference guide for editing content without touching JSX layout structures:</p>
+        <div class="grid-2">
+          <div class="quick-item">
+            <strong>Personal Details & Social Links</strong>
+            <span>Edit <code>utils/site.ts</code> &rarr; Update your name, handle, job title, email, or social profile URLs.</span>
+          </div>
+          <div class="quick-item">
+            <strong>Skills & Tech Stack</strong>
+            <span>Edit <code>utils/profile.ts</code> &rarr; Append tools to the <code>skills</code> categories array.</span>
+          </div>
+          <div class="quick-item">
+            <strong>Work Experience & Education</strong>
+            <span>Edit <code>utils/profile.ts</code> &rarr; Update the <code>internship</code> or <code>education</code> items.</span>
+          </div>
+          <div class="quick-item">
+            <strong>Add / Edit Projects</strong>
+            <span>Edit <code>utils/projects.ts</code> &rarr; Modifying an entry updates both <code>/projects</code> and <code>/projects/[slug]</code>.</span>
+          </div>
+          <div class="quick-item">
+            <strong>Publish New Articles</strong>
+            <span>Edit <code>utils/blog.ts</code> &rarr; Adding a post updates both the landing page and <code>/blog</code>.</span>
+          </div>
+          <div class="quick-item">
+            <strong>Color Palette & Design Tokens</strong>
+            <span>Edit <code>app/globals.css</code> &rarr; Update CSS custom properties under <code>:root</code> and <code>.dark</code>.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Abdul Rahman Portfolio &bull; Standalone System Architecture Documentation
+    </footer>
+  </div>
+
+  <!-- Mermaid.js Module for Dynamic SVG Rendering -->
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'dark',
+      themeVariables: {
+        darkMode: true,
+        background: '#121215',
+        primaryColor: '#27272a',
+        primaryBorderColor: '#3f3f46',
+        primaryTextColor: '#f4f4f5',
+        lineColor: '#71717a',
+        secondaryColor: '#1c1c20',
+        tertiaryColor: '#121215'
+      }
+    });
+  </script>
+</body>
+</html>
