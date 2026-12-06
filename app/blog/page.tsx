@@ -7,7 +7,7 @@ import { JsonLd, getBreadcrumbSchema, getBlogCollectionSchema } from "@/utils/se
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: `Articles by ${siteConfig.name} on JavaScript, Node.js, Express, databases, and the things learned while building web applications.`,
+  description: `Explore articles by ${siteConfig.name} on JavaScript, React, Next.js, Node.js, web development, backend technologies, databases, and practical lessons from building modern web applications.`,
   alternates: { canonical: `${siteConfig.url}/blog` },
   openGraph: {
     title: `Blog | ${siteConfig.name}`,
@@ -23,8 +23,7 @@ export default function BlogPage() {
         <p className="mb-2 text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Writing</p>
         <h1 className="font-serif text-3xl font-semibold">Blog</h1>
         <p className="mb-6 mt-5 text-sm leading-relaxed text-muted-foreground">
-          Writing about web development as I learn — projects, mistakes, and
-          things worth sharing. Full articles are published on my blog.
+          Writing about web development, JavaScript, React, Next.js, and Node.js — sharing projects, lessons, and practical coding insights. Full articles are published on my blog.
         </p>
         <div>{blogPosts.map((post) => <BlogCard key={post.slug} post={post} />)}</div>
         <a href={siteConfig.blogUrl} target="_blank" rel="noopener noreferrer" className="mt-8 inline-block text-sm underline decoration-border underline-offset-4">Visit the full blog <span aria-hidden="true">↗</span></a>

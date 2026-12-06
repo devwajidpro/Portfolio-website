@@ -22,7 +22,7 @@ export default function ProjectsPage() {
       <Container className="py-16">
         <p className="mb-2 text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Work</p>
         <h1 className="font-serif text-3xl font-semibold">Projects</h1>
-        <p className="mt-5 text-sm leading-relaxed text-muted-foreground">A selection of web applications I&apos;ve built, from a study assistant and music platform to developer tools.</p>
+        <p className="mt-5 text-sm leading-relaxed text-muted-foreground">A collection of web applications I&apos;ve built, from AI-powered tools and full-stack platforms to modern web experiences.</p>
         <ProjectGrid projects={projects} />
       </Container>
       <JsonLd data={getProjectsCollectionSchema()} />
