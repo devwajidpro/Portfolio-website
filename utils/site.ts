@@ -14,7 +14,7 @@ export const siteConfig = {
   title: `${name} | ${jobTitle} | ${handle}`,
   description: `Full Stack Developer and Computer Science student from ${city}, ${country}, building modern web applications and AI-powered solutions with Next.js, React, TypeScript, and Node.js.`,
   url: "https://www.devwajidpro.com",
-  blogUrl: "https://blog.devwajidpro.com",
+  blogUrl: "https://devwajidpro.hashnode.dev/",
   ogImage: "/og-image.png",
   email,
   jobTitle,
