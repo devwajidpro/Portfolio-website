@@ -9,4 +9,12 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-07T06:00:00Z",
     url: `${siteConfig.blogUrl}/javascript-fundamentals-every-developer-should-know`,
   },
+
+  {
+  slug: "typescript-for-react-developers-props-state-and-api-responses-without-any",
+  title: "TypeScript for React Developers: Props, State and API Responses Without `any`",
+  description: "Learn practical TypeScript for React: type props, useState, events and API responses with unknown and type guards — no any, with real code examples.",
+  date: "2026-12-11T06:00:00Z",
+  url: `${siteConfig.blogUrl}/typescript-for-react-developers-props-state-and-api-responses-without-any`,
+}
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
