@@ -11,10 +11,19 @@ export const blogPosts: BlogPost[] = [
   },
 
   {
-  slug: "typescript-for-react-developers-props-state-and-api-responses-without-any",
-  title: "TypeScript for React Developers: Props, State and API Responses Without `any`",
-  description: "Learn practical TypeScript for React: type props, useState, events and API responses with unknown and type guards — no any, with real code examples.",
-  date: "2026-12-11T06:00:00Z",
-  url: `${siteConfig.blogUrl}/typescript-for-react-developers-props-state-and-api-responses-without-any`,
-}
+    slug: "typescript-for-react-developers-props-state-and-api-responses-without-any",
+    title: "TypeScript for React Developers: Props, State and API Responses Without `any`",
+    description: "Learn practical TypeScript for React: type props, useState, events and API responses with unknown and type guards — no any, with real code examples.",
+    date: "2026-12-11T06:00:00Z",
+    url: `${siteConfig.blogUrl}/typescript-for-react-developers-props-state-and-api-responses-without-any`,
+  },
+
+  {
+    slug: "nextjs-app-router-server-components-vs-client-components-practical-guide",
+    title: "Next.js App Router: Server Components vs Client Components — A Practical Guide",
+    description:
+      "Learn when to use Server Components and Client Components in the Next.js App Router, with practical code, data-fetching patterns, and common mistakes to avoid.",
+    date: "2026-12-12T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-app-router-server-components-vs-client-components-practical-guide`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
