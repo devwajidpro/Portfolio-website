@@ -9,7 +9,6 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-07T06:00:00Z",
     url: `${siteConfig.blogUrl}/javascript-fundamentals-every-developer-should-know`,
   },
-
   {
     slug: "typescript-for-react-developers-props-state-and-api-responses-without-any",
     title: "TypeScript for React Developers: Props, State and API Responses Without `any`",
@@ -17,7 +16,6 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-11T06:00:00Z",
     url: `${siteConfig.blogUrl}/typescript-for-react-developers-props-state-and-api-responses-without-any`,
   },
-
   {
     slug: "nextjs-app-router-server-components-vs-client-components-practical-guide",
     title: "Next.js App Router: Server Components vs Client Components — A Practical Guide",
