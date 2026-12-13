@@ -24,4 +24,12 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-12T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-app-router-server-components-vs-client-components-practical-guide`,
   },
+  {
+    slug: "nextjs-server-actions-forms-without-api-routes",
+    title: "Next.js Server Actions: Build Forms Without Writing API Routes",
+    description:
+      "Learn Next.js Server Actions with a complete form example: validation, pending state, error handling, and revalidatePath — no separate API route needed.",
+    date: "2026-12-13T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-server-actions-forms-without-api-routes`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
