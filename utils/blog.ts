@@ -32,4 +32,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-13T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-server-actions-forms-without-api-routes`,
   },
+  {
+    slug: "nextjs-data-fetching-server-components-fetch-caching-streaming",
+    title:
+      "Next.js Data Fetching in Server Components: fetch, Caching and Streaming Explained",
+    description:
+      "Learn Next.js data fetching in Server Components: typed fetch, caching choices, parallel requests, Suspense streaming, and error handling.",
+    date: "2026-12-14T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-data-fetching-server-components-fetch-caching-streaming`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
