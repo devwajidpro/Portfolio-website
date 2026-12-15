@@ -41,4 +41,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-14T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-data-fetching-server-components-fetch-caching-streaming`,
   },
+  {
+    slug: "nextjs-route-handlers-build-api-endpoints-app-router",
+    title:
+      "Next.js Route Handlers: Build API Endpoints in the App Router",
+    description:
+      "Learn Next.js Route Handlers: build typed API endpoints with GET and POST, dynamic params, validation, status codes, and secure error handling.",
+    date: "2026-12-15T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-route-handlers-build-api-endpoints-app-router`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
