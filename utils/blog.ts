@@ -9,4 +9,45 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-07T06:00:00Z",
     url: `${siteConfig.blogUrl}/javascript-fundamentals-every-developer-should-know`,
   },
+  {
+    slug: "typescript-for-react-developers-props-state-and-api-responses-without-any",
+    title: "TypeScript for React Developers: Props, State and API Responses Without `any`",
+    description: "Learn practical TypeScript for React: type props, useState, events and API responses with unknown and type guards — no any, with real code examples.",
+    date: "2026-12-11T06:00:00Z",
+    url: `${siteConfig.blogUrl}/typescript-for-react-developers-props-state-and-api-responses-without-any`,
+  },
+  {
+    slug: "nextjs-app-router-server-components-vs-client-components-practical-guide",
+    title: "Next.js App Router: Server Components vs Client Components — A Practical Guide",
+    description:
+      "Learn when to use Server Components and Client Components in the Next.js App Router, with practical code, data-fetching patterns, and common mistakes to avoid.",
+    date: "2026-12-12T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-app-router-server-components-vs-client-components-practical-guide`,
+  },
+  {
+    slug: "nextjs-server-actions-forms-without-api-routes",
+    title: "Next.js Server Actions: Build Forms Without Writing API Routes",
+    description:
+      "Learn Next.js Server Actions with a complete form example: validation, pending state, error handling, and revalidatePath — no separate API route needed.",
+    date: "2026-12-13T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-server-actions-forms-without-api-routes`,
+  },
+  {
+    slug: "nextjs-data-fetching-server-components-fetch-caching-streaming",
+    title:
+      "Next.js Data Fetching in Server Components: fetch, Caching and Streaming Explained",
+    description:
+      "Learn Next.js data fetching in Server Components: typed fetch, caching choices, parallel requests, Suspense streaming, and error handling.",
+    date: "2026-12-14T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-data-fetching-server-components-fetch-caching-streaming`,
+  },
+  {
+    slug: "nextjs-route-handlers-build-api-endpoints-app-router",
+    title:
+      "Next.js Route Handlers: Build API Endpoints in the App Router",
+    description:
+      "Learn Next.js Route Handlers: build typed API endpoints with GET and POST, dynamic params, validation, status codes, and secure error handling.",
+    date: "2026-12-15T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-route-handlers-build-api-endpoints-app-router`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
