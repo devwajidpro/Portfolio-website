@@ -50,4 +50,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-15T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-route-handlers-build-api-endpoints-app-router`,
   },
+  {
+    slug: "nextjs-proxy-formerly-middleware-protect-routes-redirects",
+    title:
+      "Next.js Proxy (Formerly Middleware): Protect Routes, Redirects and Headers",
+    description:
+      "Learn Next.js 16 Proxy (formerly Middleware): protect routes with optimistic auth checks, redirects, rewrites, headers, and matcher config.",
+    date: "2026-12-16T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-proxy-formerly-middleware-protect-routes-redirects`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
