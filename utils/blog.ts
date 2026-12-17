@@ -59,4 +59,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-16T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-proxy-formerly-middleware-protect-routes-redirects`,
   },
+  {
+    slug: "nextjs-metadata-api-seo-open-graph-dynamic-metadata",
+    title:
+      "Next.js Metadata API: SEO, Open Graph and Dynamic Metadata",
+    description:
+      "Learn the Next.js Metadata API: static metadata, generateMetadata, title templates, Open Graph images, canonical URLs, sitemap and robots.",
+    date: "2026-12-17T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-metadata-api-seo-open-graph-dynamic-metadata`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
