@@ -6,6 +6,7 @@ import Link from "next/link";
 import { siteConfig } from "@/utils/site";
 import { JsonLd, getWebSiteSchema, getPersonSchema } from "@/utils/seo";
 import "./globals.css";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const bodyFont = Hanken_Grotesk({
   variable: "--font-hanken-grotesk",
@@ -62,6 +63,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <JsonLd data={getWebSiteSchema()} />
         <JsonLd data={getPersonSchema()} />
       </body>
+
+            {/* Google Analytics */}
+      <GoogleAnalytics gaId="G-Q2ZMZNMC7S" />
     </html>
   );
 }
