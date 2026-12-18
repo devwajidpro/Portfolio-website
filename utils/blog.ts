@@ -68,4 +68,18 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-17T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-metadata-api-seo-open-graph-dynamic-metadata`,
   },
+  {
+    slug: "nextjs-loading-error-and-not-found-ui",
+    title: "Next.js Loading, Error and Not-Found UI: loading.tsx, error.tsx and not-found.tsx",
+    description: "Learn Next.js loading.tsx, error.tsx and not-found.tsx: Suspense skeletons, error boundaries with retry, global-error and proper 404 handling.",
+    date: "2026-12-18T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-loading-error-and-not-found-ui`,
+  },
+  {
+    slug: "next-js-image-optimization-faster-pages-easily",
+    title: "Next.js Image Optimization: Faster Pages Easily",
+    description: "Learn next/image sizing, priority loading, blur placeholders and responsive sizes in Next.js with practical code for faster pages.",
+    date: "2026-12-18T06:00:00Z",
+    url: `${siteConfig.blogUrl}/next-js-image-optimization-faster-pages-easily`,
+  }
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
