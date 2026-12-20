@@ -81,5 +81,23 @@ export const blogPosts: BlogPost[] = [
     description: "Learn next/image sizing, priority loading, blur placeholders and responsive sizes in Next.js with practical code for faster pages.",
     date: "2026-12-18T06:00:00Z",
     url: `${siteConfig.blogUrl}/next-js-image-optimization-faster-pages-easily`,
-  }
+  },
+  {
+    slug: "nextjs-dynamic-routes-params-searchparams-generatestaticparams",
+    title:
+      "Next.js Dynamic Routes: params, searchParams and generateStaticParams Explained",
+    description:
+      "Learn Next.js dynamic routes: await params and searchParams, catch-all segments, generateStaticParams, dynamicParams and notFound for unknown slugs.",
+    date: "2026-12-19T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-dynamic-routes-params-searchparams-generatestaticparams`,
+  },
+  {
+    slug: "nextjs-layouts-vs-templates-nested-layouts-route-groups",
+    title:
+      "Next.js Layouts vs Templates: Nested Layouts and Route Groups Explained",
+    description:
+      "Learn Next.js layouts vs templates: nested layout.tsx, route groups, multiple root layouts, state preservation and when a template should remount.",
+    date: "2026-12-20T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-layouts-vs-templates-nested-layouts-route-groups`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
