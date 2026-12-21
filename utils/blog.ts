@@ -100,4 +100,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-20T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-layouts-vs-templates-nested-layouts-route-groups`,
   },
+  {
+    slug: "nextjs-parallel-routes-intercepting-routes-modals",
+    title:
+      "Next.js Parallel Routes and Intercepting Routes: Modals With Real URLs",
+    description:
+      "Learn Next.js parallel routes (@slots, default.tsx) and intercepting routes ((.)photo) to build shareable modals and split dashboards step by step.",
+    date: "2026-12-21T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-parallel-routes-intercepting-routes-modals`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
