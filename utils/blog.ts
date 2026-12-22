@@ -109,4 +109,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-21T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-parallel-routes-intercepting-routes-modals`,
   },
+  {
+    slug: "nextjs-caching-revalidation-revalidatepath-revalidatetag-updatetag",
+    title:
+      "Next.js Caching and Revalidation: revalidatePath, revalidateTag and updateTag Explained",
+    description:
+      "Learn Next.js caching and revalidation with revalidatePath, revalidateTag and updateTag, plus time-based ISR and CMS webhook examples.",
+    date: "2026-12-22T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-caching-revalidation-revalidatepath-revalidatetag-updatetag`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
