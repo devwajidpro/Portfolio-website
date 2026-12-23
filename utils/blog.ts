@@ -118,4 +118,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-22T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-caching-revalidation-revalidatepath-revalidatetag-updatetag`,
   },
+  {
+    slug: "react-usememo-vs-usecallback-when-memoization-helps",
+    title:
+      "React useMemo vs useCallback: When Memoization Actually Helps (and When It Hurts)",
+    description:
+      "Learn when React useMemo and useCallback actually help: expensive calculations, stable references for effects and memoized children, and the cases where memoization only adds overhead.",
+    date: "2026-12-23T06:00:00Z",
+    url: `${siteConfig.blogUrl}/react-usememo-vs-usecallback-when-memoization-helps`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
