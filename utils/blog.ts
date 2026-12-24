@@ -127,4 +127,11 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-23T06:00:00Z",
     url: `${siteConfig.blogUrl}/react-usememo-vs-usecallback-when-memoization-helps`,
   },
+  {
+    slug: "nextjs-forms-useactionstate-zod-validation-field-errors",
+    title: "Next.js Forms With useActionState and Zod: Field Errors, Pending State and Server Validation",
+    description: "Build Next.js forms with useActionState and Zod: server validation, per-field errors, pending state, and values preserved after a failed submit.",
+    date: "2026-12-24T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-forms-useactionstate-zod-validation-field-errors`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
