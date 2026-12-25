@@ -134,4 +134,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-24T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-forms-useactionstate-zod-validation-field-errors`,
   },
+  {
+    slug: "nodejs-rest-api-express-typescript-validation-error-handling",
+    title:
+      "Build a Node.js REST API With Express and TypeScript: Routes, Validation and Error Handling",
+    description:
+      "Build a Node.js REST API with Express and TypeScript: typed routes, Zod validation, central error handling, and a folder structure that scales.",
+    date: "2026-12-25T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nodejs-rest-api-express-typescript-validation-error-handling`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
