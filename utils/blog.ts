@@ -143,4 +143,11 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-25T06:00:00Z",
     url: `${siteConfig.blogUrl}/nodejs-rest-api-express-typescript-validation-error-handling`,
   },
+  {
+    slug: "nextjs-postgresql-prisma-schema-migrations-queries",
+    title: "PostgreSQL With Prisma in Next.js: Schema, Migrations and Type-Safe Queries",
+    description: "Connect Next.js to PostgreSQL with Prisma 7: schema design, migrations, a safe client singleton, Server Component reads, and Server Action writes.",
+    date: "2026-12-26T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-postgresql-prisma-schema-migrations-queries`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
