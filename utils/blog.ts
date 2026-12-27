@@ -150,4 +150,11 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-26T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-postgresql-prisma-schema-migrations-queries`,
   },
+  {
+    slug: "nextjs-authentication-patterns-sessions-cookies-route-protection",
+    title: "Next.js Authentication Patterns: Sessions, Cookies and Route Protection",
+    description: "Next.js authentication patterns explained: stateless vs database sessions, httpOnly cookies, Proxy checks, and authorization in a data access layer.",
+    date: "2026-12-27T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-authentication-patterns-sessions-cookies-route-protection`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
