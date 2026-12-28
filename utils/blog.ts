@@ -157,4 +157,11 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-27T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-authentication-patterns-sessions-cookies-route-protection`,
   },
+  {
+    slug: "react-suspense-nextjs-streaming-patterns-faster-pages",
+    title: "React Suspense in Next.js: Streaming Patterns for Faster Pages",
+    description: "React Suspense streaming patterns in Next.js: granular boundaries, nested fallbacks, avoiding waterfalls, and pairing Suspense with error boundaries.",
+    date: "2026-12-28T06:00:00Z",
+    url: `${siteConfig.blogUrl}/react-suspense-nextjs-streaming-patterns-faster-pages`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
