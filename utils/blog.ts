@@ -164,4 +164,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-28T06:00:00Z",
     url: `${siteConfig.blogUrl}/react-suspense-nextjs-streaming-patterns-faster-pages`,
   },
+  {
+    slug: "nextjs-environment-variables-server-only-secrets-validation",
+    title:
+      "Next.js Environment Variables: Keep Secrets Server-Only and Validate Config Early",
+    description:
+      "Next.js environment variables explained: NEXT_PUBLIC_ vs server-only secrets, server-only package, Zod config validation, and deployment checklists.",
+    date: "2026-12-29T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-environment-variables-server-only-secrets-validation`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
