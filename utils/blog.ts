@@ -173,4 +173,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-29T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-environment-variables-server-only-secrets-validation`,
   },
+  {
+    slug: "nextjs-font-optimization-next-font-cls-core-web-vitals",
+    title:
+      "Next.js Font Optimization: next/font, Layout Shift and Core Web Vitals",
+    description:
+      "Next.js font optimization with next/font: self-hosted Google and local fonts, zero layout shift, subsets, preload, and Core Web Vitals gains.",
+    date: "2026-12-30T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nextjs-font-optimization-next-font-cls-core-web-vitals`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
