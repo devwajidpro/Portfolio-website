@@ -182,4 +182,11 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-30T06:00:00Z",
     url: `${siteConfig.blogUrl}/nextjs-font-optimization-next-font-cls-core-web-vitals`,
   },
+  {
+    slug: "react-useeffect-mistakes-when-you-do-not-need-an-effect",
+    title: "React useEffect Mistakes: When You Don't Need an Effect",
+    description: "React useEffect mistakes: derived state, event logic, data fetching, cleanup and dependencies — and when you do not need an effect at all.",
+    date: "2026-12-31T06:00:00Z",
+    url: `${siteConfig.blogUrl}/react-useeffect-mistakes-when-you-do-not-need-an-effect`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
