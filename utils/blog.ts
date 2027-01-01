@@ -189,4 +189,13 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-31T06:00:00Z",
     url: `${siteConfig.blogUrl}/react-useeffect-mistakes-when-you-do-not-need-an-effect`,
   },
+  {
+    slug: "typescript-utility-types-pick-omit-record-partial",
+    title:
+      "TypeScript Utility Types in Real Projects: Pick, Omit, Record and Partial",
+    description:
+      "TypeScript utility types in real projects: use Pick, Omit, Record, Partial, Required and Readonly to derive safe types instead of duplicating interfaces.",
+    date: "2027-01-01T06:00:00Z",
+    url: `${siteConfig.blogUrl}/typescript-utility-types-pick-omit-record-partial`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
