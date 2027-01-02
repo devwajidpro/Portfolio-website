@@ -198,4 +198,13 @@ export const blogPosts: BlogPost[] = [
     date: "2027-01-01T06:00:00Z",
     url: `${siteConfig.blogUrl}/typescript-utility-types-pick-omit-record-partial`,
   },
+  {
+    slug: "nodejs-background-jobs-queues-patterns-keep-apis-fast",
+    title:
+      "Node.js Background Jobs and Queues: Patterns That Keep APIs Fast",
+    description:
+      "Node.js background jobs and queues: producers, workers, retries, idempotency and dead-letter queues with a practical example that keeps APIs fast.",
+    date: "2027-01-02T06:00:00Z",
+    url: `${siteConfig.blogUrl}/nodejs-background-jobs-queues-patterns-keep-apis-fast`,
+  },
 ].sort((first, second) => Date.parse(second.date) - Date.parse(first.date));
